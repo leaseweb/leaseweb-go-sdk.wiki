@@ -1,1 +1,1 @@
-Virtual Server
+Leaseweb Virtual Server
