@@ -1,1 +1,1 @@
-Dedicated Server
+Leaseweb Dedicated Server
