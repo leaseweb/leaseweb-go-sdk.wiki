@@ -3,6 +3,15 @@ Get your invoice data with this Invoice API.
 ## List Invoices
 Return an overview of all the invoices for the customer.
 
+**Return Type:** [Invoices](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L56)
+
+**Arguments:**
+| Name   | Type | Required |
+|--------|------|----------|
+| offset | int  | false    |
+| limit  | int  | false    |
+
+**Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/invoices-list-get
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
@@ -29,6 +38,16 @@ func example2() {
 ## Get ProForma
 Return an overview of contract items that will be invoiced as of the 1st of the upcoming month.
 
+**Return Type:** [ProForma](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L61)
+
+**Arguments:**
+| Name   | Type | Required |
+|--------|------|----------|
+| offset | int  | false    |
+| limit  | int  | false    |
+
+**Example:**
+
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/proforma-get
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
@@ -54,6 +73,15 @@ func example2() {
 
 ## Get Invoice
 Return a single invoice for the customer.
+
+**Return Type:** [Invoice](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L13)
+
+**Arguments:**
+| Name      | Type    | Required |
+|-----------|---------|----------|
+| invoiceId | string  | true     | 
+
+**Example:**
 
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/invoices-get
