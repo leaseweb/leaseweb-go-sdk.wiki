@@ -1,4 +1,3 @@
-# Leaseweb Invoice
 Get your invoice data with this Invoice API. 
 
 ## List Invoices
