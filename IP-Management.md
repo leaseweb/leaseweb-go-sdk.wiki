@@ -1,1 +1,57 @@
-Leaseweb IP Management
+Get information about your assigned IPs and manage them.
+
+## List Ips
+Return an overview of all the Ips.
+
+**Return Type:** [Ips](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15)
+
+**Arguments:**
+| Name   | Type                    | Required |
+|--------|-------------------------|----------|
+| [params](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/ips) | map[string]interface{}  | false    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/ips
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/IpManagementApi"
+
+func example1() {
+    lswIpManagementApi := IpManagementApi{}
+    result, err := lswIpManagementApi.ListIps()
+    if err != nil {
+        fmt.Println(result.Ips, result.Metadata)
+    }
+}
+
+func example2() {
+    lswIpManagementApi := IpManagementApi{}
+    params := map[string]interface{}{"limit": 10, "offset": 1}
+    result, err := lswIpManagementApi.ListIps(params)
+    if err != nil {
+        fmt.Println(result.Ips, result.Metadata)
+    }
+}
+```
+
+## Get Ip
+
+**Return Type:** [Ip](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20)
+
+**Arguments:**
+| Name   | Type   | Required |
+|--------|--------|----------|
+| ip     | string | true     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/ips/{ip}
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/IpManagementApi"
+
+func example1() {
+    lswIpManagementApi := IpManagementApi{}
+    result, err := lswIpManagementApi.GetIp("192.0.2.1")
+    if err != nil {
+        fmt.Println(result)
+    }
+}
+```
