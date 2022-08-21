@@ -3,7 +3,7 @@ Get your invoice data with this Invoice API.
 ## List Invoices
 Return an overview of all the invoices for the customer.
 
-**Return:** [`Invoices`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L56), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Invoices`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L56), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -38,7 +38,7 @@ func example2() {
 ## Get ProForma
 Return an overview of contract items that will be invoiced as of the 1st of the upcoming month.
 
-**Return:** [`ProForma`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L61), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*ProForma`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L61), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -74,7 +74,7 @@ func example2() {
 ## Get Invoice
 Return a single invoice for the customer.
 
-**Return:** [`Invoice`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Invoice`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type    | Required |
