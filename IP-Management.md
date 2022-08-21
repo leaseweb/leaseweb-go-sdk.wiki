@@ -55,3 +55,27 @@ func example1() {
     }
 }
 ```
+
+## Update Ip
+
+**Return Type:** [Ip](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20)
+
+**Arguments:**
+| Name          | Type   | Required |
+|---------------|--------|----------|
+| ip            | string | true     |
+| reverseLookup | string | true     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/ips_v2.html#operation/put/ips/{ip}
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/IpManagementApi"
+
+func example1() {
+    lswIpManagementApi := IpManagementApi{}
+    result, err := lswIpManagementApi.UpdateIp("192.0.2.1", "mydomain1.example.com")
+    if err != nil {
+        fmt.Println(result)
+    }
+}
+```
