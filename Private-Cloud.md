@@ -109,7 +109,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
 
 func example1() {
     lswPrivateCloudApi := PrivateCloudApi{}
-    result, err := lswPrivateCloudApi.GetCredentials("private cloud id", "credential type", "user name")
+    result, err := lswPrivateCloudApi.GetCredential("private cloud id", "credential type", "user name")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
