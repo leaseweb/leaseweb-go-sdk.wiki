@@ -33,7 +33,7 @@ func example2() {
 }
 ```
 
-## Get Ip
+## Get an Ip
 
 **Return Type:** [Ip](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20)
 
@@ -56,7 +56,7 @@ func example1() {
 }
 ```
 
-## Update Ip
+## Update an Ip
 
 **Return Type:** [Ip](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20)
 
@@ -74,6 +74,40 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/IpManagementApi"
 func example1() {
     lswIpManagementApi := IpManagementApi{}
     result, err := lswIpManagementApi.UpdateIp("192.0.2.1", "mydomain1.example.com")
+    if err != nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Null route an Ip
+
+**Return Type:** [NullRoute](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75)
+
+**Arguments:**
+| Name   | Type              | Required |
+|--------|-------------------|----------|
+| ip     | string            | true     |
+| params | map[string]string | false    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/ips_v2.html#operation/post/ips/{ip}/nullRoute
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/IpManagementApi"
+
+func example1() {
+    lswIpManagementApi := IpManagementApi{}
+    result, err := lswIpManagementApi. NullRouteIp("192.0.2.1")
+    if err != nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    lswIpManagementApi := IpManagementApi{}
+    params := map[string]string{"comment":"this is a comment"}
+    result, err := lswIpManagementApi. NullRouteIp("192.0.2.1", params)
     if err != nil {
         fmt.Println(result)
     }
