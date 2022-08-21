@@ -1,7 +1,7 @@
 Manage your Floating IPs with this API.
 
 ## List ranges
-**Return:** [`FloatingIpRanges`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L24), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpRanges`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L24), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -35,7 +35,7 @@ func example2() {
 ```
 
 ## Get a range
-**Return:** [`FloatingIpRange`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpRange`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type      | Required |
@@ -57,7 +57,7 @@ func example1() {
 ```
 
 ## List range definitions
-**Return:** [`FloatingIpDefinitions`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L43), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinitions`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L43), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -92,7 +92,7 @@ func example2() {
 ```
 
 ## Get a range definition
-**Return:** [`FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type      | Required |
@@ -115,7 +115,7 @@ func example1() {
 ```
 
 ## Create a range definition
-**Return:** [`FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type      | Required |
@@ -139,7 +139,7 @@ func example1() {
 ```
 
 ## Update a range definition
-**Return:** [`FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type      | Required |
@@ -162,9 +162,8 @@ func example1() {
 }
 ```
 
-
 ## Remove a range definition
-**Return:** [`FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type      | Required |
