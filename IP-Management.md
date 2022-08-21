@@ -1,7 +1,6 @@
 Get information about your assigned IPs and manage them.
 
 ## List Ips
-Return an overview of all the Ips.
 
 **Return Type:** [Ips](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
