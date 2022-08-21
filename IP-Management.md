@@ -137,7 +137,7 @@ func example1() {
 }
 ```
 
-## List null route history.
+## List null route history
 
 **Return Type:** [NullRoutes](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -155,7 +155,7 @@ func example1() {
     lswIpManagementApi := IpManagementApi{}
     result, err := lswIpManagementApi.ListNullRouteHistory()
     if err == nil {
-        fmt.Println(result.Ips, result.Metadata)
+        fmt.Println(result.NullRoutes, result.Metadata)
     }
 }
 
@@ -164,7 +164,31 @@ func example2() {
     params := map[string]interface{}{"limit": 10, "offset": 1}
     result, err := lswIpManagementApi.ListNullRouteHistory(params)
     if err == nil {
-        fmt.Println(result.Ips, result.Metadata)
+        fmt.Println(result.NullRoutes, result.Metadata)
+    }
+}
+```
+
+
+## Get null route history
+
+**Return Type:** [NullRoute](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name   | Type    | Required |
+|--------|---------|----------|
+| id     | string  | true     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/nullRoutes/{id}
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/IpManagementApi"
+
+func example1() {
+    lswIpManagementApi := IpManagementApi{}
+    result, err := lswIpManagementApi.GetNullRouteHistory("12345678")
+    if err == nil {
+        fmt.Println(result)
     }
 }
 ```
