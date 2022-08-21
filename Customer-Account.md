@@ -1,6 +1,6 @@
 View your account information and manage your contacts. 
 
-## Get customer account
+## Get a customer account
 
 **Return:** [`*CustomerAccount`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
