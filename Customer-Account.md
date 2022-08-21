@@ -210,7 +210,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
     lswCustomerAccountApi := CustomerAccountApi{}
-    err := lswCustomerAccountApi.AssignPrimaryRolesToContact("contact id", []string{"GENERAL", "TECHNICAL"})
+    err := lswCustomerAccountApi.AssignPrimaryRolesToContact("contact id", [2]string{"GENERAL", "TECHNICAL"})
     if err == nil {
         fmt.Println("Done!")
     }
