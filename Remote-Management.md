@@ -1,7 +1,7 @@
 List and update your OpenVPN profiles to connect securely to your infrastructure.
 
 ## List OpenVPN profiles
-**Return:** [`Profiles`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/remote_management.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Profiles`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/remote_management.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
