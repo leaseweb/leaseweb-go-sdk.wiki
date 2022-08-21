@@ -19,7 +19,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
 func example1() {
     lswInvoiceApi := InvoiceApi{}
     result, err := lswInvoiceApi.ListInvoices()
-    if err != nil {
+    if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
 }
@@ -28,7 +28,7 @@ func example2() {
     lswInvoiceApi := InvoiceApi{}
     offset, limit := 1, 20
     result, err := lswInvoiceApi.ListInvoices(offset, limit)
-    if err != nil {
+    if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
 }
@@ -55,7 +55,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
 func example1() {
     lswInvoiceApi := InvoiceApi{}
     result, err := lswInvoiceApi.GetProForma()
-    if err != nil {
+    if err == nil {
         fmt.Println(result)
     }
 }
@@ -64,7 +64,7 @@ func example2() {
     lswInvoiceApi := InvoiceApi{}
     offset, limit := 1, 20
     result, err := lswInvoiceApi.GetProForma(offset, limit)
-    if err != nil {
+    if err == nil {
         fmt.Println(result)
     }
 }
@@ -90,7 +90,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
 func example1() {
     lswInvoiceApi := InvoiceApi{}
     result, err := lswInvoiceApi.GetInvoice("invoice id")
-    if err != nil {
+    if err == nil {
         fmt.Println(result)
     }
 }
