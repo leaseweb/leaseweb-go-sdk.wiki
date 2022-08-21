@@ -128,7 +128,7 @@ func example1() {
     lswAbuseApi := AbuseApi{}
     result, err := lswAbuseApi.ListResolutionOptions("report id")
     if err == nil {
-        fmt.Println(result.Messages, result.Metadata)
+        fmt.Println(result.Resolutions, result.Metadata)
     }
 }
 ```
