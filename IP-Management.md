@@ -2,12 +2,12 @@ Get information about your assigned IPs and manage them.
 
 ## List Ips
 
-**Return:** [Ips](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`Ips`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type                    | Required |
 |--------|-------------------------|----------|
-| [params](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/ips) | map[string]interface{}  | false    |
+| [`params`](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/ips) | `map[string]interface{}`  | `false`    |
 
 **Example:**
 ```golang
@@ -34,12 +34,12 @@ func example2() {
 
 ## Get an Ip
 
-**Return:** [Ip](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type   | Required |
 |--------|--------|----------|
-| ip     | string | true     |
+| `ip`     | `string` | `true`     |
 
 **Example:**
 ```golang
@@ -57,13 +57,13 @@ func example1() {
 
 ## Update an Ip
 
-**Return:** [Ip](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type   | Required |
 |---------------|--------|----------|
-| ip            | string | true     |
-| reverseLookup | string | true     |
+| `ip`            | `string` | `true`     |
+| `reverseLookup` | `string` | `true`     |
 
 **Example:**
 ```golang
@@ -81,13 +81,13 @@ func example1() {
 
 ## Null route an Ip
 
-**Return:** [NullRoute](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`NullRoute`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type              | Required |
 |--------|-------------------|----------|
-| ip     | string            | true     |
-| params | map[string]string | false    |
+| `ip`     | `string`            | `true`     |
+| `params` | `map[string]string` | `false`    |
 
 **Example:**
 ```golang
@@ -114,12 +114,12 @@ func example2() {
 
 ## Remove a null route
 
-**Return:** [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type              | Required |
 |--------|-------------------|----------|
-| ip     | string            | true     |
+| `ip`     | `string`            | `true`     |
 
 **Example:**
 ```golang
@@ -137,12 +137,12 @@ func example1() {
 
 ## List null route history
 
-**Return:** [NullRoutes](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`NullRoutes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type                    | Required |
 |--------|-------------------------|----------|
-| [params](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/nullRoutes) | map[string]interface{}  | false    |
+| [`params`](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/get/nullRoutes) | `map[string]interface{}`  | `false`    |
 
 **Example:**
 ```golang
@@ -169,12 +169,12 @@ func example2() {
 
 ## Get null route history
 
-**Return:** [NullRoute](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`NullRoute`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type    | Required |
 |--------|---------|----------|
-| id     | string  | true     |
+| `id`     | `string`  | `true`     |
 
 **Example:**
 ```golang
@@ -192,13 +192,13 @@ func example1() {
 
 ## Update null route history
 
-**Return:** [NullRoute](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [LeasewebError](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`NullRoute`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L75), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type              | Required |
 |--------|-------------------|----------|
-| id     | string            | true     |
-| [params](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/put/nullRoutes/{id}) | map[string]string | false    |
+| `id`     | `string`            | `true`     |
+| [`params`](https://developer.leaseweb.com/api-docs/ips_v2.html#operation/put/nullRoutes/{id}) | `map[string]string` | `false`    |
 
 **Example:**
 ```golang
