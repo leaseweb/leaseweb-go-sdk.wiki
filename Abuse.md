@@ -72,7 +72,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
     lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.GetAbuseReportMessages("report id")
+    result, err := lswAbuseApi.ListAbuseReportMessages("report id")
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -81,7 +81,7 @@ func example1() {
 func example2() {
     lswAbuseApi := AbuseApi{}
     offset, limit := 1, 20
-    result, err := lswAbuseApi.GetAbuseReportMessages("report id", offset, limit)
+    result, err := lswAbuseApi.ListAbuseReportMessages("report id", offset, limit)
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -104,7 +104,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
     lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.CreateNewAbuseReportMessage("report id", "message body")
+    result, err := lswAbuseApi.CreateAbuseReportMessage("report id", "message body")
     if err == nil {
         fmt.Println(result)
     }
