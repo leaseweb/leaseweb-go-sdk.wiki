@@ -546,3 +546,47 @@ func example1() {
     }
 }
 ```
+
+## Cancel active job
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-cancelactivejob
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.CancelActiveJob("server id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Expire active job
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-expireactivejob
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ExpireActiveJob("server id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
