@@ -430,3 +430,96 @@ func example1() {
     }
 }
 ```
+
+## Power cycle server
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-powercycle
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    err := lswDedicatedNetworkEquipmentApi.PowerCycleServer("network equipment id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Power off server
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-poweroff
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    err := lswDedicatedNetworkEquipmentApi.PowerOffServer("network equipment id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+
+## Power on server
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-poweron
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    err := lswDedicatedNetworkEquipmentApi.PowerOnServer("network equipment id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get power status
+
+**Return:** [`*PowerStatus`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L255), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-powerinfo
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.GetPowerStatus("network equipment id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
