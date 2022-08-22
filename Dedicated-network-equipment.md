@@ -97,8 +97,10 @@ func example1() {
 | `networkEquipmentId`  | `string`   | `true`  |
 | `offset`  | `int`   | `false`  |
 | `limit`  | `int`   | `false`  |
-| `limit`  | `int`   | `false`  |
-| `limit`  | `int`   | `false`  |
+| `networkType `  | `string`   | `false`  |
+| `version `  | `string`   | `false`  |
+| `ips `  | `string`   | `false`  |
+| `nullRouted `  | `string`   | `false`  |
 
 **Example:**
 ```golang
@@ -107,7 +109,7 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEqu
 
 func example1() {
     lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.ListIps()
+    result, err := lswDedicatedNetworkEquipmentApi.ListIps("network equipment id")
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -116,9 +118,143 @@ func example1() {
 func example2() {
     lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedNetworkEquipmentApi.ListIps(offset, limit)
+    result, err := lswDedicatedNetworkEquipmentApi.ListIps("network equipment id", offset, limit)
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
+    }
+}
+```
+
+
+## Get an Ip
+
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `ip`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-get
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.GetIp("network equipment id", "127.0.0.1")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update an Ip
+
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `ip`  | `string`   | `true`  |
+| [`payload`](https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-put)  | `map[string]string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-put
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    params := map[string]string{"detectionProfile": "ADVANCED_LOW_UDP", "reverseLookup": "domain.example.com"}
+    result, err := lswDedicatedNetworkEquipmentApi.UpdateIp("network equipment id", "127.0.0.1", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Null route an Ip
+
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `ip`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-null
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.NullRouteAnIp("network equipment id", "127.0.0.1")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Remove null route an Ip
+
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `ip`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-unnull
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.RemoveNullRouteAnIp("network equipment id", "127.0.0.1")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## List null routes
+
+**Return:** [`*NullRoutes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `offset`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-nullroutehistory
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.ListNullRoutes("network equipment id")
+    if err == nil {
+        fmt.Println(result.NullRoutes, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    offset, limit := 2, 10
+    result, err := lswDedicatedNetworkEquipmentApi.ListNullRoutes("network equipment id", offset, limit)
+    if err == nil {
+        fmt.Println(result.NullRoutes, result.Metadata)
     }
 }
 ```
