@@ -86,3 +86,39 @@ func example1() {
     }
 }
 ```
+
+## List Ips
+
+**Return:** [`*Ips`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `offset`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.ListIps()
+    if err == nil {
+        fmt.Println(result.Ips, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    offset, limit := 2, 10
+    result, err := lswDedicatedNetworkEquipmentApi.ListIps(offset, limit)
+    if err == nil {
+        fmt.Println(result.Ips, result.Metadata)
+    }
+}
+```
