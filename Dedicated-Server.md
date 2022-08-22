@@ -590,3 +590,76 @@ func example1() {
     }
 }
 ```
+
+## Lunch hardware scan
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `params`                   | [`map[string]interface{}`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-hardwarescan)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-hardwarescan
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]interface{}{"callbackUrl":"url.com", "powerCycle": false}
+    result, err := lswDedicatedServerApi.LunchHardwareScan("server id", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Lunch installation
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `params`                   | [`map[string]interface{}`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-install)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-install
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]interface{}{"operatingSystemId":"operating system id"}
+    result, err := lswDedicatedServerApi.LunchInstallation("server id", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Lunch ipmi rest
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `params`                   | [`map[string]interface{}`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ipmireset)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ipmireset
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]interface{}{"callbackUrl":"url.com"}
+    result, err := lswDedicatedServerApi.LunchIpmiRest("server id", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
