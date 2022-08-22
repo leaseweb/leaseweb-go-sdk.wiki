@@ -273,3 +273,150 @@ func example2() {
     }
 }
 ```
+
+## List network interfaces
+**Return:** [`*DedicatedServerNetworkInterfaces`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L287), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListNetworkInterfaces("server id")
+    if err == nil {
+        fmt.Println(result.NetworkInterfaces, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 20
+    result, err := lswDedicatedServerApi.ListNetworkInterfaces("server id", offset, limit)
+    if err == nil {
+        fmt.Println(result.NetworkInterfaces, result.Metadata)
+    }
+}
+```
+
+## Close all network interfaces
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-close
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.CloseAllNetworkInterfaces("server id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Open all network interfaces
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-open
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.OpenAllNetworkInterfaces("server id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get a network interface
+**Return:** [`*DedicatedServerNetworkInterface`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L292), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `networkType`              | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-list-type
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetNetworkInterface("server id", "internal")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Close a network interface
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `networkType`              | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-close-type
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.CloseNetworkInterface("server id", "internal")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Open a network interface
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `networkType`              | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-open-type
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.OpenNetworkInterface("server id", "internal")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
