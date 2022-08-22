@@ -444,7 +444,6 @@ func example1() {
 }
 ```
 
-
 ## Add server to private network
 **Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -463,6 +462,85 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 func example1() {
     lswDedicatedServerApi := DedicatedServerApi{}
     err := lswDedicatedServerApi.AddServerToPrivateNetwork("server id", "private network id", 100)
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Delete a dhcp reservation
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-delete
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.DeleteDhcpReservation("server id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## List dhcp reservations
+**Return:** [`*DedicatedServerDhcpReservations`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L301), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListDhcpReservation("server id")
+    if err == nil {
+        fmt.Println(result.Leases, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 10
+    result, err := lswDedicatedServerApi.ListDhcpReservation("server id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Leases, result.Metadata)
+    }
+}
+```
+
+## Create a dhcp reservation
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-post)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-post
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]string{"bootfile":"file.txt", "hostname":"blah balh"}
+    err := lswDedicatedServerApi.CreateDhcpReservation("server id", params)
     if err == nil {
         fmt.Println("Done!")
     }
