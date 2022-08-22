@@ -258,3 +258,175 @@ func example2() {
     }
 }
 ```
+
+## List credentials
+
+**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `offset`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.ListCredentials("network equipment id")
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    offset, limit := 2, 10
+    result, err := lswDedicatedNetworkEquipmentApi.ListCredentials("network equipment id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+```
+
+## Create a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+| `password`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-post
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.CreateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "admin pass")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## List credentials by type
+
+**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `type`  | `string`   | `true`  |
+| `offset`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-list-type
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM")
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    offset, limit := 2, 10
+    result, err := lswDedicatedNetworkEquipmentApi.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM", offset, limit)
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+```
+
+## Delete a credential
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `type`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-delete
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    err := lswDedicatedNetworkEquipmentApi.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-get
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Update a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `networkEquipmentId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+| `password`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-put
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
+
+func example1() {
+    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
+    result, err := lswDedicatedNetworkEquipmentApi.UpdateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "new pass")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
