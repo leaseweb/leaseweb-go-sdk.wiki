@@ -92,7 +92,6 @@ func example1() {
 | Name                       | Type       | Required   |
 |----------------------------|------------|------------|
 | `serverId`                 | `string`   | `true`     |
-| `payload`                  | `map[string]interface{}`   | `true`     |
 
 **Example:**
 ```golang
@@ -104,6 +103,173 @@ func example1() {
     result, err := lswDedicatedServerApi.GetHardwareInformation("12345")
     if err == nil {
         fmt.Println(result)
+    }
+}
+```
+
+## List Ips
+**Return:** [`*Ips`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+| `networkType `             | `string`   | `false`    |
+| `version `                 | `string`   | `false`    |
+| `nullRouted `              | `string`   | `false`    |
+| `ips`                      | `string`   | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListIps("server id")
+    if err == nil {
+        fmt.Println(result.Ips, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 20
+    result, err := lswDedicatedServerApi.ListIps("server id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Ips, result.Metadata)
+    }
+}
+```
+
+
+## Get an Ip
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `ip`                       | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-get
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetIp("server id", "127.0.0.1")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Update an Ip
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `ip`                       | `int`      | `true`     |
+| `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-put)      | `true`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-put
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]string{"detectionProfile":"ADVANCED_LOW_UDP", "reverseLookup":"domain.example.com"}
+    result, err := lswDedicatedServerApi.UpdateIp("server id", "127.0.0.1", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Null route an Ip
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `ip`                       | `int`      | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-null
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.NullRouteAnIp("server id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Remove null route an Ip
+**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `ip`                       | `int`      | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-unnull
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.RemoveNullRouteAnIp("server id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## List null route history
+**Return:** [`*DedicatedServerNullRoutes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L273), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-nullroutehistory
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListNullRouteHistory("server id")
+    if err == nil {
+        fmt.Println(result.NullRoutes, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 20
+    result, err := lswDedicatedServerApi.ListNullRouteHistory("server id", offset, limit)
+    if err == nil {
+        fmt.Println(result.NullRoutes, result.Metadata)
     }
 }
 ```
