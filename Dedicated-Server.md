@@ -420,3 +420,51 @@ func example1() {
     }
 }
 ```
+
+## Delete server from private network
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `privateNetworkId`         | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-privatenetworks-delete
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.DeleteServerFromPrivateNetwork("server id", "private network id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+
+## Add server to private network
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `privateNetworkId`         | `string`   | `true`     |
+| `linkSpeed`                | `int`      | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-privatenetworks-put
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.AddServerToPrivateNetwork("server id", "private network id", 100)
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
