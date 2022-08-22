@@ -639,7 +639,6 @@ func example1() {
 }
 ```
 
-
 ## Lunch ipmi rest
 **Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -658,6 +657,31 @@ func example1() {
     lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]interface{}{"callbackUrl":"url.com"}
     result, err := lswDedicatedServerApi.LunchIpmiRest("server id", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Lunch rescue mode
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `params`                   | [`map[string]interface{}`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-rescuemode)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-rescuemode
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]interface{}{"rescueImageId":"GRML"}
+    result, err := lswDedicatedServerApi.LunchRescueMode("server id", params)
     if err == nil {
         fmt.Println(result)
     }
