@@ -687,3 +687,60 @@ func example1() {
     }
 }
 ```
+
+## List jobs
+**Return:** [`*DedicatedServerJobs`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L325), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-jobs-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListJobs("server id")
+    if err == nil {
+        fmt.Println(result.Jobs, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 10
+    result, err := lswDedicatedServerApi.ListJobs("server id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Jobs, result.Metadata)
+    }
+}
+```
+
+
+## Get a job
+**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `jobId`                    | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-jobs-get
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetJob("server id", "job id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
