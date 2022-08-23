@@ -14,10 +14,10 @@ Manage your Floating IPs with this API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.ListRanges()
+    result, err := LSW.FloatingIpApi{}.ListRanges()
     if err == nil {
         fmt.Println(result.Ranges, result.Metadata)
     }
@@ -25,7 +25,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := FloatingIpApi{}.ListRanges(offset, limit)
+    result, err := LSW.FloatingIpApi{}.ListRanges(offset, limit)
     if err == nil {
         fmt.Println(result.Ranges, result.Metadata)
     }
@@ -43,10 +43,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges/{rangeId}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.GetRange("10.0.0.0_29")
+    result, err := LSW.FloatingIpApi{}.GetRange("10.0.0.0_29")
     if err == nil {
         fmt.Println(result)
     }
@@ -68,10 +68,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges/{rangeId}/floatingIpDefinitions
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.ListRangeDefinitions("10.0.0.0_29")
+    result, err := LSW.FloatingIpApi{}.ListRangeDefinitions("10.0.0.0_29")
     if err == nil {
         fmt.Println(result.Ranges, result.Metadata)
     }
@@ -79,7 +79,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := FloatingIpApi{}.ListRangeDefinitions("10.0.0.0_29", offset, limit)
+    result, err := LSW.FloatingIpApi{}.ListRangeDefinitions("10.0.0.0_29", offset, limit)
     if err == nil {
         fmt.Println(result.Ranges, result.Metadata)
     }
@@ -98,10 +98,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges/{rangeId}/floatingIpDefinitions/{floatingIpDefinitionId}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.GetRangeDefinition("10.0.0.0_29", "88.17.34.108_32")
+    result, err := LSW.FloatingIpApi{}.GetRangeDefinition("10.0.0.0_29", "88.17.34.108_32")
     if err == nil {
         fmt.Println(result)
     }
@@ -121,10 +121,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/post/ranges/{rangeId}/floatingIpDefinitions
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.CreateRangeDefinition("10.0.0.0_29", "88.17.0.5/32", "95.10.126.1")
+    result, err := LSW.FloatingIpApi{}.CreateRangeDefinition("10.0.0.0_29", "88.17.0.5/32", "95.10.126.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -144,10 +144,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/put/ranges/{rangeId}/floatingIpDefinitions/{floatingIpDefinitionId}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.UpdateRangeDefinition("10.0.0.0_29", "88.17.34.108_32", "95.10.126.1")
+    result, err := LSW.FloatingIpApi{}.UpdateRangeDefinition("10.0.0.0_29", "88.17.34.108_32", "95.10.126.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -166,10 +166,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/delete/ranges/{rangeId}/floatingIpDefinitions/{floatingIpDefinitionId}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/FloatingIpApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := FloatingIpApi{}.RemoveRangeDefinition("10.0.0.0_29", "88.17.34.108_32")
+    result, err := LSW.FloatingIpApi{}.RemoveRangeDefinition("10.0.0.0_29", "88.17.34.108_32")
     if err == nil {
         fmt.Println(result)
     }
