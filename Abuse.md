@@ -141,7 +141,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    err := AbuseApi{}.ResolveAbuseReport("report id", [2]string{"CONTENT_REMOVED", "SUSPENDED"})
+    resolutions := []string{"CONTENT_REMOVED", "SUSPENDED"}
+    err := AbuseApi{}.ResolveAbuseReport("report id", resolutions)
     if err == nil {
         fmt.Println("Done!")
     }
