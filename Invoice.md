@@ -14,10 +14,10 @@ Return an overview of all the invoices for the customer.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/invoices-list-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := InvoiceApi{}.ListInvoices()
+    result, err := LSW.InvoiceApi{}.ListInvoices()
     if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
@@ -25,7 +25,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := InvoiceApi{}.ListInvoices(offset, limit)
+    result, err := LSW.InvoiceApi{}.ListInvoices(offset, limit)
     if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
@@ -48,10 +48,10 @@ Return an overview of contract items that will be invoiced as of the 1st of the 
 
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/proforma-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := InvoiceApi{}.GetProForma()
+    result, err := LSW.InvoiceApi{}.GetProForma()
     if err == nil {
         fmt.Println(result)
     }
@@ -59,7 +59,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := InvoiceApi{}.GetProForma(offset, limit)
+    result, err := LSW.InvoiceApi{}.GetProForma(offset, limit)
     if err == nil {
         fmt.Println(result)
     }
@@ -81,10 +81,10 @@ Return a single invoice for the customer.
 
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/invoices-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := InvoiceApi{}.GetInvoice("invoice id")
+    result, err := LSW.InvoiceApi{}.GetInvoice("invoice id")
     if err == nil {
         fmt.Println(result)
     }
