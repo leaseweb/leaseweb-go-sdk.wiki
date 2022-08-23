@@ -21,17 +21,15 @@ Fully manage your dedicated servers.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.List()
+    result, err := DedicatedServerApi{}.List()
     if err == nil {
         fmt.Println(result.Servers, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.List(offset, limit)
+    result, err := DedicatedServerApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.Servers, result.Metadata)
     }
@@ -52,8 +50,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.Get("12345")
+    result, err := DedicatedServerApi{}.Get("12345")
     if err == nil {
         fmt.Println(result)
     }
@@ -75,9 +72,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]interface{}{"reference": "database-server"}
-    err := lswDedicatedServerApi.Update("12345", params)
+    err := DedicatedServerApi{}.Update("12345", params)
     if err == nil {
         fmt.Println("Done!")
     }
@@ -99,8 +95,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetHardwareInformation("12345")
+    result, err := DedicatedServerApi{}.GetHardwareInformation("12345")
     if err == nil {
         fmt.Println(result)
     }
@@ -127,17 +122,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListIps("server id")
+    result, err := DedicatedServerApi{}.ListIps("server id")
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListIps("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListIps("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -160,8 +153,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetIp("server id", "127.0.0.1")
+    result, err := DedicatedServerApi{}.GetIp("server id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -185,9 +177,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]string{"detectionProfile":"ADVANCED_LOW_UDP", "reverseLookup":"domain.example.com"}
-    result, err := lswDedicatedServerApi.UpdateIp("server id", "127.0.0.1", params)
+    result, err := DedicatedServerApi{}.UpdateIp("server id", "127.0.0.1", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -209,8 +200,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.NullRouteAnIp("server id")
+    result, err := DedicatedServerApi{}.NullRouteAnIp("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -233,8 +223,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.RemoveNullRouteAnIp("server id")
+    result, err := DedicatedServerApi{}.RemoveNullRouteAnIp("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -257,17 +246,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListNullRouteHistory("server id")
+    result, err := DedicatedServerApi{}.ListNullRouteHistory("server id")
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListNullRouteHistory("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListNullRouteHistory("server id", offset, limit)
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -290,17 +277,15 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListNetworkInterfaces("server id")
+    result, err := DedicatedServerApi{}.ListNetworkInterfaces("server id")
     if err == nil {
         fmt.Println(result.NetworkInterfaces, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListNetworkInterfaces("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListNetworkInterfaces("server id", offset, limit)
     if err == nil {
         fmt.Println(result.NetworkInterfaces, result.Metadata)
     }
@@ -321,8 +306,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.CloseAllNetworkInterfaces("server id")
+    err := DedicatedServerApi{}.CloseAllNetworkInterfaces("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -343,8 +327,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.OpenAllNetworkInterfaces("server id")
+    err := DedicatedServerApi{}.OpenAllNetworkInterfaces("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -366,8 +349,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetNetworkInterface("server id", "internal")
+    result, err := DedicatedServerApi{}.GetNetworkInterface("server id", "internal")
     if err == nil {
         fmt.Println(result)
     }
@@ -390,8 +372,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.CloseNetworkInterface("server id", "internal")
+    err := DedicatedServerApi{}.CloseNetworkInterface("server id", "internal")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -413,8 +394,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.OpenNetworkInterface("server id", "internal")
+    err := DedicatedServerApi{}.OpenNetworkInterface("server id", "internal")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -436,8 +416,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.DeleteServerFromPrivateNetwork("server id", "private network id")
+    err := DedicatedServerApi{}.DeleteServerFromPrivateNetwork("server id", "private network id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -460,8 +439,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.AddServerToPrivateNetwork("server id", "private network id", 100)
+    err := DedicatedServerApi{}.AddServerToPrivateNetwork("server id", "private network id", 100)
     if err == nil {
         fmt.Println("Done!")
     }
@@ -482,8 +460,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.DeleteDhcpReservation("server id")
+    err := DedicatedServerApi{}.DeleteDhcpReservation("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -506,17 +483,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListDhcpReservation("server id")
+    result, err := DedicatedServerApi{}.ListDhcpReservation("server id")
     if err == nil {
         fmt.Println(result.Leases, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 10
-    result, err := lswDedicatedServerApi.ListDhcpReservation("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListDhcpReservation("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Leases, result.Metadata)
     }
@@ -538,9 +513,8 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]string{"bootfile":"file.txt", "hostname":"blah balh"}
-    err := lswDedicatedServerApi.CreateDhcpReservation("server id", params)
+    err := DedicatedServerApi{}.CreateDhcpReservation("server id", params)
     if err == nil {
         fmt.Println("Done!")
     }
@@ -561,8 +535,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.CancelActiveJob("server id")
+    result, err := DedicatedServerApi{}.CancelActiveJob("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -583,8 +556,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ExpireActiveJob("server id")
+    result, err := DedicatedServerApi{}.ExpireActiveJob("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -606,9 +578,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]interface{}{"callbackUrl":"url.com", "powerCycle": false}
-    result, err := lswDedicatedServerApi.LunchHardwareScan("server id", params)
+    result, err := DedicatedServerApi{}.LunchHardwareScan("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -630,9 +601,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]interface{}{"operatingSystemId":"operating system id"}
-    result, err := lswDedicatedServerApi.LunchInstallation("server id", params)
+    result, err := DedicatedServerApi{}.LunchInstallation("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -654,9 +624,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]interface{}{"callbackUrl":"url.com"}
-    result, err := lswDedicatedServerApi.LunchIpmiRest("server id", params)
+    result, err := DedicatedServerApi{}.LunchIpmiRest("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -679,9 +648,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]interface{}{"rescueImageId":"GRML"}
-    result, err := lswDedicatedServerApi.LunchRescueMode("server id", params)
+    result, err := DedicatedServerApi{}.LunchRescueMode("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -704,17 +672,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListJobs("server id")
+    result, err := DedicatedServerApi{}.ListJobs("server id")
     if err == nil {
         fmt.Println(result.Jobs, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 10
-    result, err := lswDedicatedServerApi.ListJobs("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListJobs("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Jobs, result.Metadata)
     }
@@ -737,8 +703,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetJob("server id", "job id")
+    result, err := DedicatedServerApi{}.GetJob("server id", "job id")
     if err == nil {
         fmt.Println(result)
     }
@@ -762,17 +727,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListCredentials("server id")
+    result, err := DedicatedServerApi{}.ListCredentials("server id")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedServerApi.ListCredentials("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListCredentials("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -797,8 +760,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.CreateCredential("server id", "OPERATING_SYSTEM", "admin", "admin pass")
+    result, err := DedicatedServerApi{}.CreateCredential("server id", "OPERATING_SYSTEM", "admin", "admin pass")
     if err == nil {
         fmt.Println(result)
     }
@@ -823,17 +785,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListCredentialsByType("server id", "OPERATING_SYSTEM")
+    result, err := DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedServerApi.ListCredentialsByType("server id", "OPERATING_SYSTEM", offset, limit)
+    result, err := DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -857,8 +817,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    err := DedicatedServerApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -882,8 +841,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    result, err := DedicatedServerApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
     if err == nil {
         fmt.Println(result)
     }
@@ -908,8 +866,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.UpdateCredential("server id", "OPERATING_SYSTEM", "admin", "new pass")
+    result, err := DedicatedServerApi{}.UpdateCredential("server id", "OPERATING_SYSTEM", "admin", "new pass")
     if err == nil {
         fmt.Println(result)
     }
@@ -936,16 +893,14 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetDataTrafficMetrics("server id")
+    result, err := DedicatedServerApi{}.GetDataTrafficMetrics("server id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetDataTrafficMetrics("server id", "HOUR", "SUM")
+    result, err := DedicatedServerApi{}.GetDataTrafficMetrics("server id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -972,16 +927,14 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetBandWidthMetrics("server id")
+    result, err := DedicatedServerApi{}.GetBandWidthMetrics("server id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetBandWidthMetrics("server id", "HOUR", "SUM")
+    result, err := DedicatedServerApi{}.GetBandWidthMetrics("server id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -1004,17 +957,15 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListBandWidthNotificationSettings("server id")
+    result, err := DedicatedServerApi{}.ListBandWidthNotificationSettings("server id")
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListBandWidthNotificationSettings("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListBandWidthNotificationSettings("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
@@ -1038,8 +989,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.CreateBandWidthNotificationSetting("server id", "DAILY", "1", "Gbps")
+    result, err := DedicatedServerApi{}.CreateBandWidthNotificationSetting("server id", "DAILY", "1", "Gbps")
     if err == nil {
         fmt.Println(result)
     }
@@ -1061,8 +1011,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.DeleteBandWidthNotificationSetting("server id", "notification id")
+    err := DedicatedServerApi{}.DeleteBandWidthNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1084,8 +1033,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetBandWidthNotificationSetting("server id", "notification id")
+    result, err := DedicatedServerApi{}.GetBandWidthNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1109,9 +1057,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]string{"frequency": "WEEKLY"}
-    result, err := lswDedicatedServerApi.UpdateBandWidthNotificationSetting("server id", "notification id", params)
+    result, err := DedicatedServerApi{}.UpdateBandWidthNotificationSetting("server id", "notification id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -1136,17 +1083,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListDataTrafficNotificationSettings("server id")
+    result, err := DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id")
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListDataTrafficNotificationSettings("server id", offset, limit)
+    result, err := DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
@@ -1170,8 +1115,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.CreateDataTrafficNotificationSetting("server id", "DAILY", "1", "Gbps")
+    result, err := DedicatedServerApi{}.CreateDataTrafficNotificationSetting("server id", "DAILY", "1", "Gbps")
     if err == nil {
         fmt.Println(result)
     }
@@ -1193,8 +1137,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.DeleteDataTrafficNotificationSetting("server id", "notification id")
+    err := DedicatedServerApi{}.DeleteDataTrafficNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1216,8 +1159,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetDataTrafficNotificationSetting("server id", "notification id")
+    result, err := DedicatedServerApi{}.GetDataTrafficNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1241,9 +1183,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]string{"frequency": "WEEKLY"}
-    result, err := lswDedicatedServerApi.UpdateDataTrafficNotificationSetting("server id", "notification id", params)
+    result, err := DedicatedServerApi{}.UpdateDataTrafficNotificationSetting("server id", "notification id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -1264,8 +1205,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetDdosNotificationSetting("server id")
+    result, err := DedicatedServerApi{}.GetDdosNotificationSetting("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1287,9 +1227,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     params := map[string]string{"nulling": "ENABLED"}
-    err := lswDedicatedServerApi.UpdateDdosNotificationSetting("server id")
+    err := DedicatedServerApi{}.UpdateDdosNotificationSetting("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1312,8 +1251,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.PowerCycleServer("server id")
+    err := DedicatedServerApi{}.PowerCycleServer("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1335,8 +1273,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.PowerOffServer("server id")
+    err := DedicatedServerApi{}.PowerOffServer("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1359,8 +1296,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    err := lswDedicatedServerApi.PowerOnServer("server id")
+    err := DedicatedServerApi{}.PowerOnServer("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1382,8 +1318,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetPowerStatus("server id")
+    result, err := DedicatedServerApi{}.GetPowerStatus("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1407,17 +1342,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListOperatingSystems()
+    result, err := DedicatedServerApi{}.ListOperatingSystems()
     if err == nil {
         fmt.Println(result.OperatingSystems, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListOperatingSystems(offset, limit)
+    result, err := DedicatedServerApi{}.ListOperatingSystems(offset, limit)
     if err == nil {
         fmt.Println(result.OperatingSystems, result.Metadata)
     }
@@ -1439,8 +1372,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.GetOperatingSystem("operating system id", "control panel id")
+    result, err := DedicatedServerApi{}.GetOperatingSystem("operating system id", "control panel id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1463,17 +1395,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListControlPanels()
+    result, err := DedicatedServerApi{}.ListControlPanels()
     if err == nil {
         fmt.Println(result.ControlPanels, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListControlPanels(offset, limit)
+    result, err := DedicatedServerApi{}.ListControlPanels(offset, limit)
     if err == nil {
         fmt.Println(result.ControlPanels, result.Metadata)
     }
@@ -1496,17 +1426,15 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
-    lswDedicatedServerApi := DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.ListRescueImages()
+    result, err := DedicatedServerApi{}.ListRescueImages()
     if err == nil {
         fmt.Println(result.RescueImages, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedServerApi := DedicatedServerApi{}
     offset, limit := 1, 20
-    result, err := lswDedicatedServerApi.ListRescueImages(offset, limit)
+    result, err := DedicatedServerApi{}.ListRescueImages(offset, limit)
     if err == nil {
         fmt.Println(result.RescueImages, result.Metadata)
     }
