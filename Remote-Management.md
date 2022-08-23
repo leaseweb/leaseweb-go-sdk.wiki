@@ -15,17 +15,15 @@ List and update your OpenVPN profiles to connect securely to your infrastructure
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/RemoteManagementApi"
 
 func example1() {
-    lswRemoteManagementApi := RemoteManagementApi{}
-    result, err := lswRemoteManagementApi.ListProfiles()
+    result, err := RemoteManagementApi{}.ListProfiles()
     if err == nil {
         fmt.Println(result.Profiles, result.Metadata)
     }
 }
 
 func example2() {
-    lswRemoteManagementApi := RemoteManagementApi{}
     offset, limit := 1, 20
-    result, err := lswRemoteManagementApi.ListProfiles(offset, limit)
+    result, err := RemoteManagementApi{}.ListProfiles(offset, limit)
     if err == nil {
         fmt.Println(result.Profiles, result.Metadata)
     }
@@ -46,8 +44,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/RemoteManagementApi"
 
 func example1() {
-    lswRemoteManagementApi := RemoteManagementApi{}
-    err := lswRemoteManagementApi.ChangeCredentials("new password")
+    err := RemoteManagementApi{}.ChangeCredentials("new password")
     if err == nil {
         fmt.Println("Done!")
     }
