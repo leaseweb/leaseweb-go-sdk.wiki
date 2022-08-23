@@ -13,10 +13,10 @@ Process your abuse reports with the Abuse API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#tag/Abuse-reports
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := AbuseApi{}.ListAbuseReports()
+    result, err := LSW.AbuseApi{}.ListAbuseReports()
     if err == nil {
         fmt.Println(result.AbuseReports, result.Metadata)
     }
@@ -24,7 +24,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := AbuseApi{}.ListAbuseReports(offset, limit)
+    result, err := LSW.AbuseApi{}.ListAbuseReports(offset, limit)
     if err == nil {
         fmt.Println(result.AbuseReports, result.Metadata)
     }
@@ -42,10 +42,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/get/reports/{reportId}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := AbuseApi{}.GetAbuseReport("report id")
+    result, err := LSW.AbuseApi{}.GetAbuseReport("report id")
     if err == nil {
         fmt.Println(result)
     }
@@ -65,10 +65,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/get/reports/{reportId}/messages
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := AbuseApi{}.ListAbuseReportMessages("report id")
+    result, err := LSW.AbuseApi{}.ListAbuseReportMessages("report id")
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -76,7 +76,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := AbuseApi{}.ListAbuseReportMessages("report id", offset, limit)
+    result, err := LSW.AbuseApi{}.ListAbuseReportMessages("report id", offset, limit)
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -95,10 +95,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/post/reports/{reportId}/messages
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := AbuseApi{}.CreateAbuseReportMessage("report id", "message body")
+    result, err := LSW.AbuseApi{}.CreateAbuseReportMessage("report id", "message body")
     if err == nil {
         fmt.Println(result)
     }
@@ -116,10 +116,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/get/reports/{reportId}/resolutions
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := AbuseApi{}.ListResolutionOptions("report id")
+    result, err := LSW.AbuseApi{}.ListResolutionOptions("report id")
     if err == nil {
         fmt.Println(result.Resolutions, result.Metadata)
     }
@@ -138,11 +138,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/post/reports/{reportId}/resolve
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     resolutions := []string{"CONTENT_REMOVED", "SUSPENDED"}
-    err := AbuseApi{}.ResolveAbuseReport("report id", resolutions)
+    err := LSW.AbuseApi{}.ResolveAbuseReport("report id", resolutions)
     if err == nil {
         fmt.Println("Done!")
     }
