@@ -13,10 +13,10 @@ Get an overview of all your services. You can also cancel services via this API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-list-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := ServicesApi{}.ListServices()
+    result, err := LSW.ServicesApi{}.ListServices()
     if err == nil {
         fmt.Println(result.Services, result.Metadata)
     }
@@ -24,7 +24,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := ServicesApi{}.ListServices(offset, limit)
+    result, err := LSW.ServicesApi{}.ListServices(offset, limit)
     if err == nil {
         fmt.Println(result.Services, result.Metadata)
     }
@@ -38,10 +38,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-cancel-reasons-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := ServicesApi{}.ListCancellationReasons()
+    result, err := LSW.ServicesApi{}.ListCancellationReasons()
     if err == nil {
         fmt.Println(result.CancellationReasons)
     }
@@ -60,10 +60,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := ServicesApi{}.GetService("service id")
+    result, err := LSW.ServicesApi{}.GetService("service id")
     if err == nil {
         fmt.Println(result)
     }
@@ -84,10 +84,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-cancel-post
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := ServicesApi{}.CancelService("service id", "I am scaling down", "CANCEL_OTHER")
+    err := LSW.ServicesApi{}.CancelService("service id", "I am scaling down", "CANCEL_OTHER")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -107,10 +107,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-uncancel-post
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := ServicesApi{}.UncancelService("service id")
+    err := LSW.ServicesApi{}.UncancelService("service id")
     if err == nil {
         fmt.Println("Done!")
     }
