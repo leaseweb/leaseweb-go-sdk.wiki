@@ -915,3 +915,75 @@ func example1() {
     }
 }
 ```
+
+
+## Get data traffic metrics
+
+**Return:** [`*DataTrafficMetricsV1`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L100), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name              | Type       | Required  |
+|-------------------|------------|-----------|
+| `serverId `       | `string`   | `true`    |
+| `granularity`     | `string`   | `false`   |
+| `aggregation`     | `string`   | `false`   |
+| `from`            | `string`   | `false`   |
+| `to`              | `string`   | `false`   |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-metrics-datatraffic
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetDataTrafficMetrics("server id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetDataTrafficMetrics("server id", "HOUR", "SUM")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Get bandwidth metrics
+
+**Return:** [`*BandWidthMetric`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L95), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name              | Type       | Required  |
+|-------------------|------------|-----------|
+| `serverId `       | `string`   | `true`    |
+| `granularity`     | `string`   | `false`   |
+| `aggregation`     | `string`   | `false`   |
+| `from`            | `string`   | `false`   |
+| `to`              | `string`   | `false`   |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-metrics-bandwidth
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetBandWidthMetrics("server id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetBandWidthMetrics("server id", "HOUR", "SUM")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
