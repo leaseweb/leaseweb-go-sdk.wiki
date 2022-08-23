@@ -18,10 +18,10 @@ Fully manage your dedicated servers.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.List()
+    result, err := LSW.DedicatedServerApi{}.List()
     if err == nil {
         fmt.Println(result.Servers, result.Metadata)
     }
@@ -29,7 +29,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.List(offset, limit)
+    result, err := LSW.DedicatedServerApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.Servers, result.Metadata)
     }
@@ -47,10 +47,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.Get("12345")
+    result, err := LSW.DedicatedServerApi{}.Get("12345")
     if err == nil {
         fmt.Println(result)
     }
@@ -69,11 +69,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"reference": "database-server"}
-    err := DedicatedServerApi{}.Update("12345", params)
+    err := LSW.DedicatedServerApi{}.Update("12345", params)
     if err == nil {
         fmt.Println("Done!")
     }
@@ -92,10 +92,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-hardwareinfo
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetHardwareInformation("12345")
+    result, err := LSW.DedicatedServerApi{}.GetHardwareInformation("12345")
     if err == nil {
         fmt.Println(result)
     }
@@ -119,10 +119,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListIps("server id")
+    result, err := LSW.DedicatedServerApi{}.ListIps("server id")
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -130,7 +130,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListIps("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListIps("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -150,10 +150,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetIp("server id", "127.0.0.1")
+    result, err := LSW.DedicatedServerApi{}.GetIp("server id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -174,11 +174,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"detectionProfile":"ADVANCED_LOW_UDP", "reverseLookup":"domain.example.com"}
-    result, err := DedicatedServerApi{}.UpdateIp("server id", "127.0.0.1", params)
+    result, err := LSW.DedicatedServerApi{}.UpdateIp("server id", "127.0.0.1", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -197,10 +197,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-null
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.NullRouteAnIp("server id")
+    result, err := LSW.DedicatedServerApi{}.NullRouteAnIp("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -220,10 +220,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-unnull
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.RemoveNullRouteAnIp("server id")
+    result, err := LSW.DedicatedServerApi{}.RemoveNullRouteAnIp("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -243,10 +243,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-nullroutehistory
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListNullRouteHistory("server id")
+    result, err := LSW.DedicatedServerApi{}.ListNullRouteHistory("server id")
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -254,7 +254,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListNullRouteHistory("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListNullRouteHistory("server id", offset, limit)
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -274,10 +274,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListNetworkInterfaces("server id")
+    result, err := LSW.DedicatedServerApi{}.ListNetworkInterfaces("server id")
     if err == nil {
         fmt.Println(result.NetworkInterfaces, result.Metadata)
     }
@@ -285,7 +285,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListNetworkInterfaces("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListNetworkInterfaces("server id", offset, limit)
     if err == nil {
         fmt.Println(result.NetworkInterfaces, result.Metadata)
     }
@@ -303,10 +303,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-close
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.CloseAllNetworkInterfaces("server id")
+    err := LSW.DedicatedServerApi{}.CloseAllNetworkInterfaces("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -324,10 +324,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-open
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.OpenAllNetworkInterfaces("server id")
+    err := LSW.DedicatedServerApi{}.OpenAllNetworkInterfaces("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -346,10 +346,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-list-type
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetNetworkInterface("server id", "internal")
+    result, err := LSW.DedicatedServerApi{}.GetNetworkInterface("server id", "internal")
     if err == nil {
         fmt.Println(result)
     }
@@ -369,10 +369,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-close-type
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.CloseNetworkInterface("server id", "internal")
+    err := LSW.DedicatedServerApi{}.CloseNetworkInterface("server id", "internal")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -391,10 +391,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-open-type
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.OpenNetworkInterface("server id", "internal")
+    err := LSW.DedicatedServerApi{}.OpenNetworkInterface("server id", "internal")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -413,10 +413,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-privatenetworks-delete
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.DeleteServerFromPrivateNetwork("server id", "private network id")
+    err := LSW.DedicatedServerApi{}.DeleteServerFromPrivateNetwork("server id", "private network id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -436,10 +436,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-privatenetworks-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.AddServerToPrivateNetwork("server id", "private network id", 100)
+    err := LSW.DedicatedServerApi{}.AddServerToPrivateNetwork("server id", "private network id", 100)
     if err == nil {
         fmt.Println("Done!")
     }
@@ -457,10 +457,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-delete
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.DeleteDhcpReservation("server id")
+    err := LSW.DedicatedServerApi{}.DeleteDhcpReservation("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -480,10 +480,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListDhcpReservation("server id")
+    result, err := LSW.DedicatedServerApi{}.ListDhcpReservation("server id")
     if err == nil {
         fmt.Println(result.Leases, result.Metadata)
     }
@@ -491,7 +491,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 10
-    result, err := DedicatedServerApi{}.ListDhcpReservation("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListDhcpReservation("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Leases, result.Metadata)
     }
@@ -510,11 +510,11 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-post
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"bootfile":"file.txt", "hostname":"blah balh"}
-    err := DedicatedServerApi{}.CreateDhcpReservation("server id", params)
+    err := LSW.DedicatedServerApi{}.CreateDhcpReservation("server id", params)
     if err == nil {
         fmt.Println("Done!")
     }
@@ -532,10 +532,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-cancelactivejob
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.CancelActiveJob("server id")
+    result, err := LSW.DedicatedServerApi{}.CancelActiveJob("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -553,10 +553,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-expireactivejob
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ExpireActiveJob("server id")
+    result, err := LSW.DedicatedServerApi{}.ExpireActiveJob("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -575,11 +575,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-hardwarescan
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"callbackUrl":"url.com", "powerCycle": false}
-    result, err := DedicatedServerApi{}.LunchHardwareScan("server id", params)
+    result, err := LSW.DedicatedServerApi{}.LunchHardwareScan("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -598,11 +598,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-install
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"operatingSystemId":"operating system id"}
-    result, err := DedicatedServerApi{}.LunchInstallation("server id", params)
+    result, err := LSW.DedicatedServerApi{}.LunchInstallation("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -621,11 +621,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ipmireset
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"callbackUrl":"url.com"}
-    result, err := DedicatedServerApi{}.LunchIpmiRest("server id", params)
+    result, err := LSW.DedicatedServerApi{}.LunchIpmiRest("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -645,11 +645,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-rescuemode
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"rescueImageId":"GRML"}
-    result, err := DedicatedServerApi{}.LunchRescueMode("server id", params)
+    result, err := LSW.DedicatedServerApi{}.LunchRescueMode("server id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -669,10 +669,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-jobs-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListJobs("server id")
+    result, err := LSW.DedicatedServerApi{}.ListJobs("server id")
     if err == nil {
         fmt.Println(result.Jobs, result.Metadata)
     }
@@ -680,7 +680,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 10
-    result, err := DedicatedServerApi{}.ListJobs("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListJobs("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Jobs, result.Metadata)
     }
@@ -700,10 +700,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-jobs-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetJob("server id", "job id")
+    result, err := LSW.DedicatedServerApi{}.GetJob("server id", "job id")
     if err == nil {
         fmt.Println(result)
     }
@@ -724,10 +724,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListCredentials("server id")
+    result, err := LSW.DedicatedServerApi{}.ListCredentials("server id")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -735,7 +735,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := DedicatedServerApi{}.ListCredentials("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListCredentials("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -757,10 +757,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-post
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.CreateCredential("server id", "OPERATING_SYSTEM", "admin", "admin pass")
+    result, err := LSW.DedicatedServerApi{}.CreateCredential("server id", "OPERATING_SYSTEM", "admin", "admin pass")
     if err == nil {
         fmt.Println(result)
     }
@@ -782,10 +782,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-list-type
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM")
+    result, err := LSW.DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -793,7 +793,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -814,10 +814,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-delete
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    err := LSW.DedicatedServerApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -838,10 +838,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    result, err := LSW.DedicatedServerApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
     if err == nil {
         fmt.Println(result)
     }
@@ -863,10 +863,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.UpdateCredential("server id", "OPERATING_SYSTEM", "admin", "new pass")
+    result, err := LSW.DedicatedServerApi{}.UpdateCredential("server id", "OPERATING_SYSTEM", "admin", "new pass")
     if err == nil {
         fmt.Println(result)
     }
@@ -890,17 +890,17 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-metrics-datatraffic
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetDataTrafficMetrics("server id")
+    result, err := LSW.DedicatedServerApi{}.GetDataTrafficMetrics("server id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := DedicatedServerApi{}.GetDataTrafficMetrics("server id", "HOUR", "SUM")
+    result, err := LSW.DedicatedServerApi{}.GetDataTrafficMetrics("server id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -924,17 +924,17 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-metrics-bandwidth
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetBandWidthMetrics("server id")
+    result, err := LSW.DedicatedServerApi{}.GetBandWidthMetrics("server id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := DedicatedServerApi{}.GetBandWidthMetrics("server id", "HOUR", "SUM")
+    result, err := LSW.DedicatedServerApi{}.GetBandWidthMetrics("server id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -954,10 +954,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListBandWidthNotificationSettings("server id")
+    result, err := LSW.DedicatedServerApi{}.ListBandWidthNotificationSettings("server id")
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
@@ -965,7 +965,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListBandWidthNotificationSettings("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListBandWidthNotificationSettings("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
@@ -986,10 +986,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-post
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.CreateBandWidthNotificationSetting("server id", "DAILY", "1", "Gbps")
+    result, err := LSW.DedicatedServerApi{}.CreateBandWidthNotificationSetting("server id", "DAILY", "1", "Gbps")
     if err == nil {
         fmt.Println(result)
     }
@@ -1008,10 +1008,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-delete
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.DeleteBandWidthNotificationSetting("server id", "notification id")
+    err := LSW.DedicatedServerApi{}.DeleteBandWidthNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1030,10 +1030,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetBandWidthNotificationSetting("server id", "notification id")
+    result, err := LSW.DedicatedServerApi{}.GetBandWidthNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1054,11 +1054,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"frequency": "WEEKLY"}
-    result, err := DedicatedServerApi{}.UpdateBandWidthNotificationSetting("server id", "notification id", params)
+    result, err := LSW.DedicatedServerApi{}.UpdateBandWidthNotificationSetting("server id", "notification id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -1080,10 +1080,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id")
+    result, err := LSW.DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id")
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
@@ -1091,7 +1091,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id", offset, limit)
     if err == nil {
         fmt.Println(result.Settings, result.Metadata)
     }
@@ -1112,10 +1112,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-post
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.CreateDataTrafficNotificationSetting("server id", "DAILY", "1", "Gbps")
+    result, err := LSW.DedicatedServerApi{}.CreateDataTrafficNotificationSetting("server id", "DAILY", "1", "Gbps")
     if err == nil {
         fmt.Println(result)
     }
@@ -1134,10 +1134,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-delete
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.DeleteDataTrafficNotificationSetting("server id", "notification id")
+    err := LSW.DedicatedServerApi{}.DeleteDataTrafficNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1156,10 +1156,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetDataTrafficNotificationSetting("server id", "notification id")
+    result, err := LSW.DedicatedServerApi{}.GetDataTrafficNotificationSetting("server id", "notification id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1180,11 +1180,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"frequency": "WEEKLY"}
-    result, err := DedicatedServerApi{}.UpdateDataTrafficNotificationSetting("server id", "notification id", params)
+    result, err := LSW.DedicatedServerApi{}.UpdateDataTrafficNotificationSetting("server id", "notification id", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -1202,10 +1202,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetDdosNotificationSetting("server id")
+    result, err := LSW.DedicatedServerApi{}.GetDdosNotificationSetting("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1224,11 +1224,11 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-put
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"nulling": "ENABLED"}
-    err := DedicatedServerApi{}.UpdateDdosNotificationSetting("server id")
+    err := LSW.DedicatedServerApi{}.UpdateDdosNotificationSetting("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1248,10 +1248,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-powercycle
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.PowerCycleServer("server id")
+    err := LSW.DedicatedServerApi{}.PowerCycleServer("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1270,10 +1270,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-poweroff
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.PowerOffServer("server id")
+    err := LSW.DedicatedServerApi{}.PowerOffServer("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1293,10 +1293,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-poweron
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := DedicatedServerApi{}.PowerOnServer("server id")
+    err := LSW.DedicatedServerApi{}.PowerOnServer("server id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -1315,10 +1315,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-powerinfo
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetPowerStatus("server id")
+    result, err := LSW.DedicatedServerApi{}.GetPowerStatus("server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1339,10 +1339,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListOperatingSystems()
+    result, err := LSW.DedicatedServerApi{}.ListOperatingSystems()
     if err == nil {
         fmt.Println(result.OperatingSystems, result.Metadata)
     }
@@ -1350,7 +1350,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListOperatingSystems(offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListOperatingSystems(offset, limit)
     if err == nil {
         fmt.Println(result.OperatingSystems, result.Metadata)
     }
@@ -1369,10 +1369,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-get
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.GetOperatingSystem("operating system id", "control panel id")
+    result, err := LSW.DedicatedServerApi{}.GetOperatingSystem("operating system id", "control panel id")
     if err == nil {
         fmt.Println(result)
     }
@@ -1392,10 +1392,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-controlpanels-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListControlPanels()
+    result, err := LSW.DedicatedServerApi{}.ListControlPanels()
     if err == nil {
         fmt.Println(result.ControlPanels, result.Metadata)
     }
@@ -1403,7 +1403,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListControlPanels(offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListControlPanels(offset, limit)
     if err == nil {
         fmt.Println(result.ControlPanels, result.Metadata)
     }
@@ -1423,10 +1423,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/rescueimages-list
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := DedicatedServerApi{}.ListRescueImages()
+    result, err := LSW.DedicatedServerApi{}.ListRescueImages()
     if err == nil {
         fmt.Println(result.RescueImages, result.Metadata)
     }
@@ -1434,7 +1434,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := DedicatedServerApi{}.ListRescueImages(offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListRescueImages(offset, limit)
     if err == nil {
         fmt.Println(result.RescueImages, result.Metadata)
     }
