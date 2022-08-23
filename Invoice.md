@@ -17,17 +17,15 @@ Return an overview of all the invoices for the customer.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
 
 func example1() {
-    lswInvoiceApi := InvoiceApi{}
-    result, err := lswInvoiceApi.ListInvoices()
+    result, err := InvoiceApi{}.ListInvoices()
     if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
 }
 
 func example2() {
-    lswInvoiceApi := InvoiceApi{}
     offset, limit := 1, 20
-    result, err := lswInvoiceApi.ListInvoices(offset, limit)
+    result, err := InvoiceApi{}.ListInvoices(offset, limit)
     if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
@@ -53,17 +51,15 @@ Return an overview of contract items that will be invoiced as of the 1st of the 
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
 
 func example1() {
-    lswInvoiceApi := InvoiceApi{}
-    result, err := lswInvoiceApi.GetProForma()
+    result, err := InvoiceApi{}.GetProForma()
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    lswInvoiceApi := InvoiceApi{}
     offset, limit := 1, 20
-    result, err := lswInvoiceApi.GetProForma(offset, limit)
+    result, err := InvoiceApi{}.GetProForma(offset, limit)
     if err == nil {
         fmt.Println(result)
     }
@@ -88,8 +84,7 @@ Return a single invoice for the customer.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InvoiceApi"
 
 func example1() {
-    lswInvoiceApi := InvoiceApi{}
-    result, err := lswInvoiceApi.GetInvoice("invoice id")
+    result, err := InvoiceApi{}.GetInvoice("invoice id")
     if err == nil {
         fmt.Println(result)
     }
