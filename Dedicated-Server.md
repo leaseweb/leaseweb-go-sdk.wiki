@@ -1271,3 +1271,27 @@ func example1() {
     }
 }
 ```
+
+## Update DDOS notification settings
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `serverId`                 | `string`   | `true`     |
+| `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-put)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-put
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    params := map[string]string{"nulling": "ENABLED"}
+    err := lswDedicatedServerApi.UpdateDdosNotificationSetting("server id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
