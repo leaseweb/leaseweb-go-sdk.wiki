@@ -16,17 +16,15 @@ Process your abuse reports with the Abuse API.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.ListAbuseReports()
+    result, err := AbuseApi{}.ListAbuseReports()
     if err == nil {
         fmt.Println(result.AbuseReports, result.Metadata)
     }
 }
 
 func example2() {
-    lswAbuseApi := AbuseApi{}
     offset, limit := 1, 20
-    result, err := lswAbuseApi.ListAbuseReports(offset, limit)
+    result, err := AbuseApi{}.ListAbuseReports(offset, limit)
     if err == nil {
         fmt.Println(result.AbuseReports, result.Metadata)
     }
@@ -47,8 +45,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.GetAbuseReport("report id")
+    result, err := AbuseApi{}.GetAbuseReport("report id")
     if err == nil {
         fmt.Println(result)
     }
@@ -71,17 +68,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.ListAbuseReportMessages("report id")
+    result, err := AbuseApi{}.ListAbuseReportMessages("report id")
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
 }
 
 func example2() {
-    lswAbuseApi := AbuseApi{}
     offset, limit := 1, 20
-    result, err := lswAbuseApi.ListAbuseReportMessages("report id", offset, limit)
+    result, err := AbuseApi{}.ListAbuseReportMessages("report id", offset, limit)
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -103,8 +98,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.CreateAbuseReportMessage("report id", "message body")
+    result, err := AbuseApi{}.CreateAbuseReportMessage("report id", "message body")
     if err == nil {
         fmt.Println(result)
     }
@@ -125,8 +119,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    lswAbuseApi := AbuseApi{}
-    result, err := lswAbuseApi.ListResolutionOptions("report id")
+    result, err := AbuseApi{}.ListResolutionOptions("report id")
     if err == nil {
         fmt.Println(result.Resolutions, result.Metadata)
     }
@@ -148,8 +141,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/AbuseApi"
 
 func example1() {
-    lswAbuseApi := AbuseApi{}
-    err := lswAbuseApi.ResolveAbuseReport("report id", [2]string{"CONTENT_REMOVED", "SUSPENDED"})
+    err := AbuseApi{}.ResolveAbuseReport("report id", [2]string{"CONTENT_REMOVED", "SUSPENDED"})
     if err == nil {
         fmt.Println("Done!")
     }
