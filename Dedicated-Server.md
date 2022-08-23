@@ -1389,3 +1389,93 @@ func example1() {
     }
 }
 ```
+
+
+## List operating systems
+**Return:** [`*OperatingSystems`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L411), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+| `controlPanelId`           | `string`   | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListOperatingSystems()
+    if err == nil {
+        fmt.Println(result.OperatingSystems, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 20
+    result, err := lswDedicatedServerApi.ListOperatingSystems(offset, limit)
+    if err == nil {
+        fmt.Println(result.OperatingSystems, result.Metadata)
+    }
+}
+```
+
+## Get an operating system
+**Return:** [`*OperatingSystem`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L416), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `operatingSystemId`        | `string`   | `true`     |
+| `controlPanelId`           | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-get
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetOperatingSystem("operating system id", "control panel id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## List control panels
+**Return:** [`*ControlPanels`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L443), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+| `operatingSystemId`        | `string`   | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-controlpanels-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListControlPanels()
+    if err == nil {
+        fmt.Println(result.ControlPanels, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 1, 20
+    result, err := lswDedicatedServerApi.ListControlPanels(offset, limit)
+    if err == nil {
+        fmt.Println(result.ControlPanels, result.Metadata)
+    }
+}
+```
