@@ -16,17 +16,15 @@ Get an overview of all your services. You can also cancel services via this API.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
 
 func example1() {
-    lswServicesApi := ServicesApi{}
-    result, err := lswServicesApi.ListServices()
+    result, err := ServicesApi{}.ListServices()
     if err == nil {
         fmt.Println(result.Services, result.Metadata)
     }
 }
 
 func example2() {
-    lswServicesApi := ServicesApi{}
     offset, limit := 2, 10
-    result, err := lswServicesApi.ListServices(offset, limit)
+    result, err := ServicesApi{}.ListServices(offset, limit)
     if err == nil {
         fmt.Println(result.Services, result.Metadata)
     }
@@ -43,8 +41,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
 
 func example1() {
-    lswServicesApi := ServicesApi{}
-    result, err := lswServicesApi.ListCancellationReasons()
+    result, err := ServicesApi{}.ListCancellationReasons()
     if err == nil {
         fmt.Println(result.CancellationReasons)
     }
@@ -66,8 +63,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
 
 func example1() {
-    lswServicesApi := ServicesApi{}
-    result, err := lswServicesApi.GetService("service id")
+    result, err := ServicesApi{}.GetService("service id")
     if err == nil {
         fmt.Println(result)
     }
@@ -91,8 +87,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
 
 func example1() {
-    lswServicesApi := ServicesApi{}
-    err := lswServicesApi.CancelService("service id", "I am scaling down", "CANCEL_OTHER")
+    err := ServicesApi{}.CancelService("service id", "I am scaling down", "CANCEL_OTHER")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -115,8 +110,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/ServicesApi"
 
 func example1() {
-    lswServicesApi := ServicesApi{}
-    err := lswServicesApi.UncancelService("service id")
+    err := ServicesApi{}.UncancelService("service id")
     if err == nil {
         fmt.Println("Done!")
     }
