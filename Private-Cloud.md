@@ -13,10 +13,10 @@ Manage your private cloud with this API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.ListPrivateClouds()
+    result, err := LSW.PrivateCloudApi{}.ListPrivateClouds()
     if err == nil {
         fmt.Println(result.PrivateClouds, result.Metadata)
     }
@@ -24,7 +24,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := PrivateCloudApi{}.ListPrivateClouds(offset, limit)
+    result, err := LSW.PrivateCloudApi{}.ListPrivateClouds(offset, limit)
     if err == nil {
         fmt.Println(result.PrivateClouds, result.Metadata)
     }
@@ -43,10 +43,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetPrivateCloud("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.GetPrivateCloud("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
@@ -68,10 +68,10 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/credentials/{credentialType}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.ListCredentials("private cloud id", "credential type")
+    result, err := LSW.PrivateCloudApi{}.ListCredentials("private cloud id", "credential type")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -79,7 +79,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := PrivateCloudApi{}.ListCredentials("private cloud id", "credential type", offset, limit)
+    result, err := LSW.PrivateCloudApi{}.ListCredentials("private cloud id", "credential type", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -100,10 +100,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/credentials/{credentialType}/{username}
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetCredential("private cloud id", "credential type", "user name")
+    result, err := LSW.PrivateCloudApi{}.GetCredential("private cloud id", "credential type", "user name")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -126,17 +126,17 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/metrics/datatraffic
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetDataTrafficMetrics("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.GetDataTrafficMetrics("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := PrivateCloudApi{}.GetDataTrafficMetrics("private cloud id", "HOUR", "SUM")
+    result, err := LSW.PrivateCloudApi{}.GetDataTrafficMetrics("private cloud id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -159,17 +159,17 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/metrics/bandwidth
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetBandWidthMetrics("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.GetBandWidthMetrics("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := PrivateCloudApi{}.GetBandWidthMetrics("private cloud id", "HOUR", "SUM")
+    result, err := LSW.PrivateCloudApi{}.GetBandWidthMetrics("private cloud id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -192,17 +192,17 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/metrics/cpu
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetCpuMetrics("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.GetCpuMetrics("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := PrivateCloudApi{}.GetCpuMetrics("private cloud id", "HOUR", "SUM")
+    result, err := LSW.PrivateCloudApi{}.GetCpuMetrics("private cloud id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -225,17 +225,17 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/metrics/memory
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetMemoryMetrics("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.GetMemoryMetrics("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := PrivateCloudApi{}.GetMemoryMetrics("private cloud id", "HOUR", "SUM")
+    result, err := LSW.PrivateCloudApi{}.GetMemoryMetrics("private cloud id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -259,17 +259,17 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/privateclouds_v2.html#operation/get/privateClouds/{id}/metrics/storage
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateCloudApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := PrivateCloudApi{}.GetStorageMetrics("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.GetStorageMetrics("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    result, err := PrivateCloudApi{}.GetStorageMetrics("private cloud id", "HOUR", "SUM")
+    result, err := LSW.PrivateCloudApi{}.GetStorageMetrics("private cloud id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
