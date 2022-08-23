@@ -15,17 +15,15 @@ Create private networks, add and remove servers with this API.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    result, err := lswPrivateNetworkingApi.ListPrivateNetworks()
+    result, err := PrivateNetworkingApi{}.ListPrivateNetworks()
     if err == nil {
         fmt.Println(result.PrivateNetworks, result.Metadata)
     }
 }
 
 func example2() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
     offset, limit := 1, 20
-    result, err := lswPrivateNetworkingApi.ListPrivateNetworks(offset, limit)
+    result, err := PrivateNetworkingApi{}.ListPrivateNetworks(offset, limit)
     if err == nil {
         fmt.Println(result.PrivateNetworks, result.Metadata)
     }
@@ -46,8 +44,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    result, err := lswPrivateNetworkingApi.CreatePrivateNetwork("private network name")
+    result, err := PrivateNetworkingApi{}.CreatePrivateNetwork("private network name")
     if err == nil {
         fmt.Println(result)
     }
@@ -68,8 +65,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    result, err := lswPrivateNetworkingApi.GetPrivateNetwork("private network id")
+    result, err := PrivateNetworkingApi{}.GetPrivateNetwork("private network id")
     if err == nil {
         fmt.Println(result)
     }
@@ -91,8 +87,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    result, err := lswPrivateNetworkingApi.UpdatePrivateNetwork("private network id", "new name")
+    result, err := PrivateNetworkingApi{}.UpdatePrivateNetwork("private network id", "new name")
     if err == nil {
         fmt.Println(result)
     }
@@ -113,8 +108,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    err := lswPrivateNetworkingApi.DeletePrivateNetwork("private network id")
+    err := PrivateNetworkingApi{}.DeletePrivateNetwork("private network id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -137,17 +131,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    result, err := lswPrivateNetworkingApi.ListDhcpReservations("private network id")
+    result, err := PrivateNetworkingApi{}.ListDhcpReservations("private network id")
     if err == nil {
         fmt.Println(result.DhcpReservations, result.Metadata)
     }
 }
 
 func example2() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
     offset, limit := 1, 20
-    result, err := lswPrivateNetworkingApi.ListDhcpReservations("private network id", offset, limit)
+    result, err := PrivateNetworkingApi{}.ListDhcpReservations("private network id", offset, limit)
     if err == nil {
         fmt.Println(result.DhcpReservations, result.Metadata)
     }
@@ -171,8 +163,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    result, err := lswPrivateNetworkingApi.CreateDhcpReservation("private network id", "127.0.0.1", "D8:87:03:52:0A:0F", true)
+    result, err := PrivateNetworkingApi{}.CreateDhcpReservation("private network id", "127.0.0.1", "D8:87:03:52:0A:0F", true)
     if err == nil {
         fmt.Println(result)
     }
@@ -194,8 +185,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/PrivateNetworkingApi"
 
 func example1() {
-    lswPrivateNetworkingApi := PrivateNetworkingApi{}
-    err := lswPrivateNetworkingApi.DeleteDhcpReservation("private network id", "127.0.0.1")
+    err := PrivateNetworkingApi{}.DeleteDhcpReservation("private network id", "127.0.0.1")
     if err == nil {
         fmt.Println("Done!")
     }
