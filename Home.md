@@ -8,15 +8,16 @@ You can generate your API key at the [Customer Portal](https://secure.leaseweb.c
 In this example, you will know how to authenticate an API call and retrieve a list of dedicated servers you currently have at Leaseweb.
 
 ```golang
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb"
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/InitLeasewebClient"
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func authenticate() {
-    leaseweb.InitLeasewebClient("api key here")
+    InitLeasewebClient("api key here")
 }
 
 func authenticateAndGetDedicatedServers() {
-    leaseweb.InitLeasewebClient("api key here")
-    result, err := leaseweb.DedicatedServerApi{}.List()
+    InitLeasewebClient("api key here")
+    result, err := DedicatedServerApi{}.List()
     if err != nil {
         fmt.Println(result.Servers, result.Metadata)
     }
