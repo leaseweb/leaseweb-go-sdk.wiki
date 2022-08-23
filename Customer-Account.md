@@ -201,7 +201,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    err := CustomerAccountApi{}.AssignPrimaryRolesToContact("contact id", [2]string{"GENERAL", "TECHNICAL"})
+    roles := []string{"GENERAL", "TECHNICAL"}
+    err := CustomerAccountApi{}.AssignPrimaryRolesToContact("contact id", roles)
     if err == nil {
         fmt.Println("Done!")
     }
