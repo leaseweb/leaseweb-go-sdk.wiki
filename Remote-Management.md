@@ -12,10 +12,10 @@ List and update your OpenVPN profiles to connect securely to your infrastructure
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/remotemanagement_v2.html#operation/get/remoteManagement/profiles
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/RemoteManagementApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := RemoteManagementApi{}.ListProfiles()
+    result, err := LSW.RemoteManagementApi{}.ListProfiles()
     if err == nil {
         fmt.Println(result.Profiles, result.Metadata)
     }
@@ -23,7 +23,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := RemoteManagementApi{}.ListProfiles(offset, limit)
+    result, err := LSW.RemoteManagementApi{}.ListProfiles(offset, limit)
     if err == nil {
         fmt.Println(result.Profiles, result.Metadata)
     }
@@ -41,10 +41,10 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/remotemanagement_v2.html#operation/post/remoteManagement/changeCredentials
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/RemoteManagementApi"
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := RemoteManagementApi{}.ChangeCredentials("new password")
+    err := LSW.RemoteManagementApi{}.ChangeCredentials("new password")
     if err == nil {
         fmt.Println("Done!")
     }
