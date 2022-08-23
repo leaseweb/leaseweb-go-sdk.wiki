@@ -988,8 +988,6 @@ func example2() {
 }
 ```
 
-
-
 ## List bandwidth notification settings
 **Return:** [`*BandWidthNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L214), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -1036,7 +1034,7 @@ func example2() {
 
 **Example:**
 ```golang
-// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-list
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-post
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
@@ -1082,7 +1080,7 @@ func example1() {
 
 **Example:**
 ```golang
-// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-delete
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-get
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
 
 func example1() {
