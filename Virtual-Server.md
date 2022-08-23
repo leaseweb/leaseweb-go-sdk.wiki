@@ -15,17 +15,15 @@ Control your virtual servers with the Virtual Servers API.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.ListVirtualServers()
+    result, err := VirtualServerApi{}.ListVirtualServers()
     if err == nil {
         fmt.Println(result.VirtualServers, result.Metadata)
     }
 }
 
 func example2() {
-    lswVirtualServerApi := VirtualServerApi{}
     offset, limit := 1, 20
-    result, err := lswVirtualServerApi.ListVirtualServers(offset, limit)
+    result, err := VirtualServerApi{}.ListVirtualServers(offset, limit)
     if err == nil {
         fmt.Println(result.VirtualServers, result.Metadata)
     }
@@ -46,8 +44,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.GetVirtualServer("virtual server id")
+    result, err := VirtualServerApi{}.GetVirtualServer("virtual server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -69,8 +66,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.UpdateVirtualServer("virtual server id", "new reference")
+    result, err := VirtualServerApi{}.UpdateVirtualServer("virtual server id", "new reference")
     if err == nil {
         fmt.Println(result)
     }
@@ -91,8 +87,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.PowerOn("virtual server id")
+    result, err := VirtualServerApi{}.PowerOn("virtual server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -113,8 +108,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.PowerOff("virtual server id")
+    result, err := VirtualServerApi{}.PowerOff("virtual server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -135,8 +129,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.Reboot("virtual server id")
+    result, err := VirtualServerApi{}.Reboot("virtual server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -159,8 +152,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.Reinstall("virtual server id", "operating system id")
+    result, err := VirtualServerApi{}.Reinstall("virtual server id", "operating system id")
     if err == nil {
         fmt.Println(result)
     }
@@ -185,17 +177,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.ListCredentials("virtual server id", "credential type")
+    result, err := VirtualServerApi{}.ListCredentials("virtual server id", "credential type")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
 }
 
 func example2() {
-    lswVirtualServerApi := VirtualServerApi{}
     offset, limit := 2, 10
-    result, err := lswVirtualServerApi.ListCredentials("virtual server id", "credential type", offset, limit)
+    result, err := VirtualServerApi{}.ListCredentials("virtual server id", "credential type", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -220,8 +210,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.GetCredential("virtual server id", "username", "credential type")
+    result, err := VirtualServerApi{}.GetCredential("virtual server id", "username", "credential type")
     if err == nil {
         fmt.Println(result)
     }
@@ -247,16 +236,14 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.GetDataTrafficMetrics("virtual server id")
+    result, err := VirtualServerApi{}.GetDataTrafficMetrics("virtual server id")
     if err == nil {
         fmt.Println(result)
     }
 }
 
 func example2() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.GetDataTrafficMetrics("virtual server id", "HOUR", "SUM")
+    result, err := VirtualServerApi{}.GetDataTrafficMetrics("virtual server id", "HOUR", "SUM")
     if err == nil {
         fmt.Println(result)
     }
@@ -279,17 +266,15 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/VirtualServerApi"
 
 func example1() {
-    lswVirtualServerApi := VirtualServerApi{}
-    result, err := lswVirtualServerApi.ListTemplates("virtual server id")
+    result, err := VirtualServerApi{}.ListTemplates("virtual server id")
     if err == nil {
         fmt.Println(result.Templates, result.Metadata)
     }
 }
 
 func example2() {
-    lswVirtualServerApi := VirtualServerApi{}
     offset, limit := 1, 20
-    result, err := lswVirtualServerApi.ListTemplates("virtual server id", offset, limit)
+    result, err := VirtualServerApi{}.ListTemplates("virtual server id", offset, limit)
     if err == nil {
         fmt.Println(result.Templates, result.Metadata)
     }
