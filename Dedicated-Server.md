@@ -744,3 +744,174 @@ func example1() {
     }
 }
 ```
+
+## List credentials
+
+**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name           | Type       | Required    |
+|----------------|------------|-------------|
+| `serverId`     | `string`   | `true`      |
+| `offset`       | `int`      | `false`     |
+| `limit`        | `int`      | `false`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-list
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListCredentials("server id")
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 2, 10
+    result, err := lswDedicatedServerApi.ListCredentials("server id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+```
+
+## Create a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `serverId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+| `password`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-post
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.CreateCredential("server id", "OPERATING_SYSTEM", "admin", "admin pass")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## List credentials by type
+
+**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `serverId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `offset`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-list-type
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.ListCredentialsByType("server id", "OPERATING_SYSTEM")
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+
+func example2() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    offset, limit := 2, 10
+    result, err := lswDedicatedServerApi.ListCredentialsByType("server id", "OPERATING_SYSTEM", offset, limit)
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+```
+
+## Delete a credential
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `serverId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-delete
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    err := lswDedicatedServerApi.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `serverId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-get
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `serverId`  | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+| `password`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-put
+import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedServerApi"
+
+func example1() {
+    lswDedicatedServerApi := DedicatedServerApi{}
+    result, err := lswDedicatedServerApi.UpdateCredential("server id", "OPERATING_SYSTEM", "admin", "new pass")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
