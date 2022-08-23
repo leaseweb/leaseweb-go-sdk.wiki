@@ -16,11 +16,9 @@ func authenticate() {
 
 func authenticateAndGetDedicatedServers() {
     leaseweb.InitLeasewebClient("api key here")
-    lswDedicatedServerApi := leaseweb.DedicatedServerApi{}
-    result, err := lswDedicatedServerApi.List()
+    result, err := leaseweb.DedicatedServerApi{}.List()
     if err != nil {
         fmt.Println(result.Servers, result.Metadata)
     }
 }
-
 ```
