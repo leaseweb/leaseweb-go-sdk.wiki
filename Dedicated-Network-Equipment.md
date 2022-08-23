@@ -22,17 +22,15 @@ Fully manage your dedicated network equipment.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.List()
+    result, err := DedicatedNetworkEquipmentApi{}.List()
     if err == nil {
         fmt.Println(result.NetworkEquipments, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedNetworkEquipmentApi.List(offset, limit)
+    result, err := DedicatedNetworkEquipmentApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.NetworkEquipments, result.Metadata)
     }
@@ -54,8 +52,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.Get("network equipment id")
+    result, err := DedicatedNetworkEquipmentApi{}.Get("network equipment id")
     if err == nil {
         fmt.Println(result)
     }
@@ -79,8 +76,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    err := lswDedicatedNetworkEquipmentApi.Update("network equipment id", "new reference")
+    err := DedicatedNetworkEquipmentApi{}.Update("network equipment id", "new reference")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -108,17 +104,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.ListIps("network equipment id")
+    result, err := DedicatedNetworkEquipmentApi{}.ListIps("network equipment id")
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedNetworkEquipmentApi.ListIps("network equipment id", offset, limit)
+    result, err := DedicatedNetworkEquipmentApi{}.ListIps("network equipment id", offset, limit)
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -142,8 +136,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.GetIp("network equipment id", "127.0.0.1")
+    result, err := DedicatedNetworkEquipmentApi{}.GetIp("network equipment id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -167,9 +160,8 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     params := map[string]string{"detectionProfile": "ADVANCED_LOW_UDP", "reverseLookup": "domain.example.com"}
-    result, err := lswDedicatedNetworkEquipmentApi.UpdateIp("network equipment id", "127.0.0.1", params)
+    result, err := DedicatedNetworkEquipmentApi{}.UpdateIp("network equipment id", "127.0.0.1", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -192,8 +184,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.NullRouteAnIp("network equipment id", "127.0.0.1")
+    result, err := DedicatedNetworkEquipmentApi{}.NullRouteAnIp("network equipment id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -216,8 +207,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.RemoveNullRouteAnIp("network equipment id", "127.0.0.1")
+    result, err := DedicatedNetworkEquipmentApi{}.RemoveNullRouteAnIp("network equipment id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -242,17 +232,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.ListNullRoutes("network equipment id")
+    result, err := DedicatedNetworkEquipmentApi{}.ListNullRoutes("network equipment id")
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedNetworkEquipmentApi.ListNullRoutes("network equipment id", offset, limit)
+    result, err := DedicatedNetworkEquipmentApi{}.ListNullRoutes("network equipment id", offset, limit)
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -276,17 +264,15 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.ListCredentials("network equipment id")
+    result, err := DedicatedNetworkEquipmentApi{}.ListCredentials("network equipment id")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedNetworkEquipmentApi.ListCredentials("network equipment id", offset, limit)
+    result, err := DedicatedNetworkEquipmentApi{}.ListCredentials("network equipment id", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -311,8 +297,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.CreateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "admin pass")
+    result, err := DedicatedNetworkEquipmentApi{}.CreateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "admin pass")
     if err == nil {
         fmt.Println(result)
     }
@@ -337,17 +322,15 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM")
+    result, err := DedicatedNetworkEquipmentApi{}.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM")
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
 }
 
 func example2() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
     offset, limit := 2, 10
-    result, err := lswDedicatedNetworkEquipmentApi.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM", offset, limit)
+    result, err := DedicatedNetworkEquipmentApi{}.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM", offset, limit)
     if err == nil {
         fmt.Println(result.Credentials, result.Metadata)
     }
@@ -371,8 +354,7 @@ func example2() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    err := lswDedicatedNetworkEquipmentApi.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    err := DedicatedNetworkEquipmentApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -396,8 +378,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    result, err := DedicatedNetworkEquipmentApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
     if err == nil {
         fmt.Println(result)
     }
@@ -423,8 +404,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.UpdateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "new pass")
+    result, err := DedicatedNetworkEquipmentApi{}.UpdateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "new pass")
     if err == nil {
         fmt.Println(result)
     }
@@ -446,8 +426,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    err := lswDedicatedNetworkEquipmentApi.PowerCycleServer("network equipment id")
+    err := DedicatedNetworkEquipmentApi{}.PowerCycleServer("network equipment id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -469,8 +448,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    err := lswDedicatedNetworkEquipmentApi.PowerOffServer("network equipment id")
+    err := DedicatedNetworkEquipmentApi{}.PowerOffServer("network equipment id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -493,8 +471,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    err := lswDedicatedNetworkEquipmentApi.PowerOnServer("network equipment id")
+    err := DedicatedNetworkEquipmentApi{}.PowerOnServer("network equipment id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -516,8 +493,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/DedicatedNetworkEquipmentApi"
 
 func example1() {
-    lswDedicatedNetworkEquipmentApi := DedicatedNetworkEquipmentApi{}
-    result, err := lswDedicatedNetworkEquipmentApi.GetPowerStatus("network equipment id")
+    result, err := DedicatedNetworkEquipmentApi{}.GetPowerStatus("network equipment id")
     if err == nil {
         fmt.Println(result)
     }
