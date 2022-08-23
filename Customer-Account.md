@@ -10,8 +10,7 @@ View your account information and manage your contacts.
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    result, err := lswCustomerAccountApi.GetCustomerAccount()
+    result, err := CustomerAccountApi{}.GetCustomerAccount()
     if err == nil {
         fmt.Println(result)
     }
@@ -33,8 +32,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    err := lswCustomerAccountApi.UpdateCustomerAccount(Address{"City": "Amsterdam"})
+    err := CustomerAccountApi{}.UpdateCustomerAccount(Address{"City": "Amsterdam"})
     if err == nil {
         fmt.Println("Done!")
     }
@@ -60,16 +58,14 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    result, err := lswCustomerAccountApi.ListContacts()
+    result, err := CustomerAccountApi{}.ListContacts()
     if err == nil {
         fmt.Println(result.Contacts, result.Metadata)
     }
 }
 
 func example2() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    result, err := lswCustomerAccountApi.ListContacts(1, 10, [1]string{"TECHNICAL"})
+    result, err := CustomerAccountApi{}.ListContacts(1, 10, [1]string{"TECHNICAL"})
     if err == nil {
         fmt.Println(result.Contacts, result.Metadata)
     }
@@ -94,7 +90,6 @@ import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/Contact"
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/Phone"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
     newContact := Contact{
         Description: "Mr.",
 	Email:       "john@doe.com",
@@ -104,7 +99,7 @@ func example1() {
 	Mobile:      Phone{CountryCode: "NL", Number: "682212341"},
 	Phone:       Phone{CountryCode: "NL", Number: "682212342"},
     }
-    result, err := lswCustomerAccountApi.CreateContact(newContact)
+    result, err := CustomerAccountApi{}.CreateContact(newContact)
     if err == nil {
         fmt.Println(result)
     }
@@ -127,8 +122,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    err := lswCustomerAccountApi.DeleteContact("contact id")
+    err := CustomerAccountApi{}.DeleteContact("contact id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -151,8 +145,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    result, err := lswCustomerAccountApi.GetContact("contact id")
+    result, err := CustomerAccountApi{}.GetContact("contact id")
     if err == nil {
         fmt.Println(result)
     }
@@ -178,8 +171,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    err := lswCustomerAccountApi.UpdateContact(
+    err := CustomerAccountApi{}.UpdateContact(
         "contact id",
         Phone{CountryCode: "NL", Number: "653388213"},
 	[]string{"GENERAL", "TECHNICAL"},
@@ -209,8 +201,7 @@ func example1() {
 import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/CustomerAccountApi"
 
 func example1() {
-    lswCustomerAccountApi := CustomerAccountApi{}
-    err := lswCustomerAccountApi.AssignPrimaryRolesToContact("contact id", [2]string{"GENERAL", "TECHNICAL"})
+    err := CustomerAccountApi{}.AssignPrimaryRolesToContact("contact id", [2]string{"GENERAL", "TECHNICAL"})
     if err == nil {
         fmt.Println("Done!")
     }
