@@ -467,3 +467,49 @@ func example2() {
     }
 }
 ```
+
+
+## Get DDOS notification settings
+**Return:** [`*DdosNotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L209), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/ddos
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.GetDdosNotificationSetting("private rack id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update DDOS notification settings
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-put)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/ddos
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    params := map[string]string{"nulling": "ENABLED"}
+    err := LSW.DedicatedRackApi{}.UpdateDdosNotificationSetting("private rack id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
