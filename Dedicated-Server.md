@@ -200,7 +200,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.DedicatedServerApi{}.NullRouteAnIp("server id")
+    result, err := LSW.DedicatedServerApi{}.NullRouteAnIp("server id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -223,7 +223,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.DedicatedServerApi{}.RemoveNullRouteAnIp("server id")
+    result, err := LSW.DedicatedServerApi{}.RemoveNullRouteAnIp("server id", "127.0.0.1")
     if err == nil {
         fmt.Println(result)
     }
