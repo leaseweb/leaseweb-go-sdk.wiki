@@ -399,3 +399,71 @@ func example1() {
     }
 }
 ```
+
+
+## Get data traffic metrics
+
+**Return:** [`*DataTrafficMetricsV1`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L100), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name              | Type       | Required  |
+|-------------------|------------|-----------|
+| `privateRackId`   | `string`   | `true`    |
+| `granularity`     | `string`   | `false`   |
+| `aggregation`     | `string`   | `false`   |
+| `from`            | `string`   | `false`   |
+| `to`              | `string`   | `false`   |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/metrics/datatraffic
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.GetDataTrafficMetrics("private rack id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    result, err := LSW.DedicatedRackApi{}.GetDataTrafficMetrics("private rack id", "HOUR", "SUM")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Get bandwidth metrics
+
+**Return:** [`*BandWidthMetric`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L95), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name              | Type       | Required  |
+|-------------------|------------|-----------|
+| `privateRackId`   | `string`   | `true`    |
+| `granularity`     | `string`   | `false`   |
+| `aggregation`     | `string`   | `false`   |
+| `from`            | `string`   | `false`   |
+| `to`              | `string`   | `false`   |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/metrics/bandwidth
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.GetBandWidthMetrics("private rack id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    result, err := LSW.DedicatedRackApi{}.GetBandWidthMetrics("private rack id", "HOUR", "SUM")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
