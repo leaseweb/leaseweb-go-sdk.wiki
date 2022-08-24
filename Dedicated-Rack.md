@@ -513,3 +513,249 @@ func example1() {
 }
 ```
 
+
+## List bandwidth notification settings
+**Return:** [`*BandWidthNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L214), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/bandwidth
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.ListBandWidthNotificationSettings("private rack id")
+    if err == nil {
+        fmt.Println(result.Settings, result.Metadata)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 20
+    result, err := LSW.DedicatedRackApi{}.ListBandWidthNotificationSettings("private rack id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Settings, result.Metadata)
+    }
+}
+```
+
+## Create a bandwidth notification setting
+**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `frequency`                | `string`   | `true`     |
+| `threshold`                | `string`   | `true`     |
+| `unit`                     | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/notificationSettings/bandwidth
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.CreateBandWidthNotificationSetting("private rack id", "DAILY", "1", "Gbps")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete a bandwidth notification setting
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `notificationId`           | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/delete/privateRacks/{privateRackId}/notificationSettings/bandwidth/{notificationId}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.DedicatedRackApi{}.DeleteBandWidthNotificationSetting("private rack id", "notification id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get a bandwidth notification setting
+**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `notificationId`           | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/bandwidth/{notificationId}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.GetBandWidthNotificationSetting("private rack id", "notification id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update a bandwidth notification setting
+**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `notificationId`           | `string`   | `true`     |
+| `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-put)   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/bandwidth/{notificationId}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    params := map[string]string{"frequency": "WEEKLY"}
+    result, err := LSW.DedicatedRackApi{}.UpdateBandWidthNotificationSetting("private rack id", "notification id", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## List datatrrafic notification settings
+**Return:** [`*DataTrafficNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L219), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `offset`                   | `int`      | `false`    |
+| `limit`                    | `int`      | `false`    |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/datatraffic
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.ListDataTrafficNotificationSettings("private rack id")
+    if err == nil {
+        fmt.Println(result.Settings, result.Metadata)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 20
+    result, err := LSW.DedicatedRackApi{}.ListDataTrafficNotificationSettings("private rack id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Settings, result.Metadata)
+    }
+}
+```
+
+## Create a datatrrafic notification setting
+**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `frequency`                | `string`   | `true`     |
+| `threshold`                | `string`   | `true`     |
+| `unit`                     | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/notificationSettings/datatraffic
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.CreateDataTrafficNotificationSetting("private rack id", "DAILY", "1", "Gbps")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete a datatrrafic notification setting
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `notificationId`           | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/delete/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.DedicatedRackApi{}.DeleteDataTrafficNotificationSetting("private rack id", "notification id")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get a datatrrafic notification setting
+**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `notificationId`           | `string`   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.GetDataTrafficNotificationSetting("private rack id", "notification id")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update a datatrrafic notification setting
+**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                       | Type       | Required   |
+|----------------------------|------------|------------|
+| `privateRackId`            | `string`   | `true`     |
+| `notificationId`           | `string`   | `true`     |
+| `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId})   | `true`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    params := map[string]string{"frequency": "WEEKLY"}
+    result, err := LSW.DedicatedRackApi{}.UpdateDataTrafficNotificationSetting("private rack id", "notification id", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
