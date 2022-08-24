@@ -168,7 +168,7 @@ func example1() {
 | Name                       | Type       | Required   |
 |----------------------------|------------|------------|
 | `serverId`                 | `string`   | `true`     |
-| `ip`                       | `int`      | `true`     |
+| `ip`                       | `string`   | `true`     |
 | `params`                   | [`map[string]string`](https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-put)      | `true`    |
 
 **Example:**
@@ -192,7 +192,7 @@ func example1() {
 | Name                       | Type       | Required   |
 |----------------------------|------------|------------|
 | `serverId`                 | `string`   | `true`     |
-| `ip`                       | `int`      | `true`     |
+| `ip`                       | `string`   | `true`     |
 
 **Example:**
 ```golang
@@ -215,7 +215,7 @@ func example1() {
 | Name                       | Type       | Required   |
 |----------------------------|------------|------------|
 | `serverId`                 | `string`   | `true`     |
-| `ip`                       | `int`      | `true`     |
+| `ip`                       | `string`   | `true`     |
 
 **Example:**
 ```golang
