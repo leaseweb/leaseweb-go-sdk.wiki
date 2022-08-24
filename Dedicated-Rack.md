@@ -235,3 +235,167 @@ func example2() {
     }
 }
 ```
+
+
+## List credentials
+
+**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name           | Type       | Required    |
+|----------------|------------|-------------|
+| `privateRackId`| `string`   | `true`      |
+| `offset`       | `int`      | `false`     |
+| `limit`        | `int`      | `false`     |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/credentials
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.ListCredentials("private rack id")
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+
+func example2() {
+    offset, limit := 2, 10
+    result, err := LSW.DedicatedRackApi{}.ListCredentials("private rack id", offset, limit)
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+```
+
+## Create a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `privateRackId` | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+| `password`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/credentials
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.CreateCredential("private rack id", "OPERATING_SYSTEM", "admin", "admin pass")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## List credentials by type
+
+**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `privateRackId`|  `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `offset`  | `int`   | `false`  |
+| `limit`  | `int`   | `false`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/credentials/{type}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.ListCredentialsByType("private rack id", "OPERATING_SYSTEM")
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+
+func example2() {
+    offset, limit := 2, 10
+    result, err := LSW.DedicatedRackApi{}.ListCredentialsByType("private rack id", "OPERATING_SYSTEM", offset, limit)
+    if err == nil {
+        fmt.Println(result.Credentials, result.Metadata)
+    }
+}
+```
+
+## Delete a credential
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `privateRackId` | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/delete/privateRacks/{privateRackId}/credentials/{type}/{username}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.DedicatedRackApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `privateRackId` | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/credentials/{type}/{username}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update a credential
+
+**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name     | Type    | Required |
+|----------|---------|----------|
+| `privateRackId` | `string`   | `true`  |
+| `credentialType`  | `string`   | `true`  |
+| `username`  | `string`   | `true`  |
+| `password`  | `string`   | `true`  |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/credentials/{type}/{username}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.DedicatedRackApi{}.UpdateCredential("private rack id", "OPERATING_SYSTEM", "admin", "new pass")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
