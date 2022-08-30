@@ -246,7 +246,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.DedicatedServerApi{}.ListNullRouteHistory("server id")
+    result, err := LSW.DedicatedServerApi{}.ListNullRoutes("server id")
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -254,7 +254,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.DedicatedServerApi{}.ListNullRouteHistory("server id", offset, limit)
+    result, err := LSW.DedicatedServerApi{}.ListNullRoutes("server id", offset, limit)
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -1327,7 +1327,7 @@ func example1() {
 
 
 ## List operating systems
-**Return:** [`*OperatingSystems`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L411), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerOperatingSystems`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L411), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1358,7 +1358,7 @@ func example2() {
 ```
 
 ## Get an operating system
-**Return:** [`*OperatingSystem`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L416), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerOperatingSystem`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L416), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1380,7 +1380,7 @@ func example1() {
 ```
 
 ## List control panels
-**Return:** [`*ControlPanels`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L443), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerControlPanels`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L443), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1412,7 +1412,7 @@ func example2() {
 
 
 ## List rescue images
-**Return:** [`*RescueImages`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L453), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerRescueImages`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L453), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
