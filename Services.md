@@ -16,7 +16,7 @@ Get an overview of all your services. You can also cancel services via this API.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.ServicesApi{}.ListServices()
+    result, err := LSW.ServicesApi{}.List()
     if err == nil {
         fmt.Println(result.Services, result.Metadata)
     }
@@ -24,7 +24,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := LSW.ServicesApi{}.ListServices(offset, limit)
+    result, err := LSW.ServicesApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.Services, result.Metadata)
     }
@@ -33,7 +33,7 @@ func example2() {
 
 ## List cancellation reasons
 
-**Return:** [`*CancellationReasons`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/services.go#L42), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*ServicesCancellationReasons`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/services.go#L42), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Example:**
 ```golang
@@ -63,7 +63,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.ServicesApi{}.GetService("service id")
+    result, err := LSW.ServicesApi{}.Get("service id")
     if err == nil {
         fmt.Println(result)
     }
@@ -87,7 +87,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := LSW.ServicesApi{}.CancelService("service id", "I am scaling down", "CANCEL_OTHER")
+    err := LSW.ServicesApi{}.Cancel("service id", "I am scaling down", "CANCEL_OTHER")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -110,7 +110,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := LSW.ServicesApi{}.UncancelService("service id")
+    err := LSW.ServicesApi{}.Uncancel("service id")
     if err == nil {
         fmt.Println("Done!")
     }
