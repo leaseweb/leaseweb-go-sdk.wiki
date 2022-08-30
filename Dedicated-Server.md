@@ -1412,7 +1412,7 @@ func example2() {
 
 
 ## List rescue images
-**Return:** [`*DedicatedServerRescueImages`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L453), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerRescueImages`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L439), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
