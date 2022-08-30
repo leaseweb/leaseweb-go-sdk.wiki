@@ -10,7 +10,7 @@ View your account information and manage your contacts.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.CustomerAccountApi{}.GetCustomerAccount()
+    result, err := LSW.CustomerAccountApi{}.Get()
     if err == nil {
         fmt.Println(result)
     }
@@ -24,7 +24,7 @@ func example1() {
 **Arguments:**
 | Name      | Type       | Required  |
 |-----------|------------|-----------|
-| `address` | [`Address`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L22)  | `true`    |
+| `address` | [`CustomerAccountAddress`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L22)  | `true`    |
 
 **Example:**
 ```golang
@@ -32,7 +32,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := LSW.CustomerAccountApi{}.UpdateCustomerAccount(Address{"City": "Amsterdam"})
+    err := LSW.CustomerAccountApi{}.Update(LSW.CustomerAccountAddress{"City": "Amsterdam"})
     if err == nil {
         fmt.Println("Done!")
     }
@@ -41,7 +41,7 @@ func example1() {
 
 ## List customer contacts
 
-**Return:** [`*Contacts`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L32), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccountContacts`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L32), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
@@ -65,7 +65,7 @@ func example1() {
 }
 
 func example2() {
-    result, err := LSW.CustomerAccountApi{}.ListContacts(1, 10, [1]string{"TECHNICAL"})
+    result, err := LSW.CustomerAccountApi{}.ListContacts(1, 10, []string{"TECHNICAL"})
     if err == nil {
         fmt.Println(result.Contacts, result.Metadata)
     }
@@ -74,30 +74,28 @@ func example2() {
 
 ## Create a customer contact
 
-**Return:** [`*Contact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccountContact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
 | Name           | Type       | Required  |
 |----------------|------------|-----------|
-| `contact`      | [`Contact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37)      | `true`   |
+| `contact`      | [`CustomerAccountContact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37)      | `true`   |
 
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-create-post
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/Contact"
-import "github.com/majidkarimizadeh/leaseweb-go-sdk/leaseweb/Phone"
 
 func example1() {
-    newContact := Contact{
+    newContact := LSW.CustomerAccountContact{
         Description: "Mr.",
-	Email:       "john@doe.com",
-	FirstName:   "John",
-	LastName:    "Doe",
-	Roles:       []string{"GENERAL", "TECHNICAL", "BILLING"},
-	Mobile:      Phone{CountryCode: "NL", Number: "682212341"},
-	Phone:       Phone{CountryCode: "NL", Number: "682212342"},
+	    Email:       "john@doe.com",
+	    FirstName:   "John",
+	    LastName:    "Doe",
+	    Roles:       []string{"GENERAL", "TECHNICAL", "BILLING"},
+	    Mobile:      LSW.CustomerAccountPhone{CountryCode: "NL", Number: "682212341"},
+	    Phone:       LSW.CustomerAccountPhone{CountryCode: "NL", Number: "682212342"},
     }
     result, err := LSW.CustomerAccountApi{}.CreateContact(newContact)
     if err == nil {
@@ -131,7 +129,7 @@ func example1() {
 
 ## Get a customer contact
 
-**Return:** [`*Contact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccountContact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
@@ -160,9 +158,9 @@ func example1() {
 | Name           | Type       | Required  |
 |----------------|------------|-----------|
 | `contactId`    | `string`   | `true`    |
-| `phone`        | [`phone`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `true`    |
+| `phone`        | [`CustomerAccountPhone`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `true`    |
 | `roles`    | `[]string`   | `true`    |
-| `mobile`    | [`phone`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `false`    |
+| `mobile`    | [`CustomerAccountPhone`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `false`    |
 | `description`    | `string`   | `false`    |
 
 **Example:**
@@ -173,10 +171,10 @@ import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 func example1() {
     err := LSW.CustomerAccountApi{}.UpdateContact(
         "contact id",
-        Phone{CountryCode: "NL", Number: "653388213"},
-	[]string{"GENERAL", "TECHNICAL"},
-	Phone{CountryCode: "NL", Number: "653388214"},
-	"Description"
+        LSW.CustomerAccountPhone{CountryCode: "NL", Number: "653388213"},
+	    []string{"GENERAL", "TECHNICAL"},
+	    LSW.CustomerAccountPhone{CountryCode: "NL", Number: "653388214"},
+	    "Description"
     )
     if err == nil {
         fmt.Println("Done!")
