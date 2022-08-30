@@ -15,7 +15,7 @@ Get information about your assigned IPs and manage them.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.ListIps()
+    result, err := LSW.IpManagementApi{}.List()
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -23,7 +23,7 @@ func example1() {
 
 func example2() {
     params := map[string]interface{}{"limit": 10, "offset": 1}
-    result, err := LSW.IpManagementApi{}.ListIps(params)
+    result, err := LSW.IpManagementApi{}.List(params)
     if err == nil {
         fmt.Println(result.Ips, result.Metadata)
     }
@@ -45,7 +45,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.GetIp("192.0.2.1")
+    result, err := LSW.IpManagementApi{}.Get("192.0.2.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -68,7 +68,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.UpdateIp("192.0.2.1", "mydomain1.example.com")
+    result, err := LSW.IpManagementApi{}.Update("192.0.2.1", "mydomain1.example.com")
     if err == nil {
         fmt.Println(result)
     }
@@ -91,7 +91,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.NullRouteIp("192.0.2.1")
+    result, err := LSW.IpManagementApi{}.NullRouteAnIp("192.0.2.1")
     if err == nil {
         fmt.Println(result)
     }
@@ -99,7 +99,7 @@ func example1() {
 
 func example2() {
     params := map[string]string{"comment":"this is a comment"}
-    result, err := LSW.IpManagementApi{}.NullRouteIp("192.0.2.1", params)
+    result, err := LSW.IpManagementApi{}.NullRouteAnIp("192.0.2.1", params)
     if err == nil {
         fmt.Println(result)
     }
@@ -121,7 +121,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := LSW.IpManagementApi{}.RemoveNullRouteIp("192.0.2.1")
+    err := LSW.IpManagementApi{}.RemoveNullRouteAnIp("192.0.2.1")
     if err != nil {
         fmt.Println(err)
     }
@@ -143,7 +143,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.ListNullRouteHistory()
+    result, err := LSW.IpManagementApi{}.ListNullRoutes()
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -151,7 +151,7 @@ func example1() {
 
 func example2() {
     params := map[string]interface{}{"limit": 10, "offset": 1}
-    result, err := LSW.IpManagementApi{}.ListNullRouteHistory(params)
+    result, err := LSW.IpManagementApi{}.ListNullRoutes(params)
     if err == nil {
         fmt.Println(result.NullRoutes, result.Metadata)
     }
@@ -173,7 +173,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.GetNullRouteHistory("12345678")
+    result, err := LSW.IpManagementApi{}.GetNullRoute("12345678")
     if err == nil {
         fmt.Println(result)
     }
@@ -196,7 +196,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.IpManagementApi{}.UpdateNullRouteIp("12345678")
+    result, err := LSW.IpManagementApi{}.UpdateNullRoute("12345678")
     if err == nil {
         fmt.Println(result)
     }
@@ -204,7 +204,7 @@ func example1() {
 
 func example2() {
     params := map[string]string{"comment": "this is a comment"}
-    result, err := LSW.IpManagementApi{}.UpdateNullRouteIp("12345678", params)
+    result, err := LSW.IpManagementApi{}.UpdateNullRoute("12345678", params)
     if err == nil {
         fmt.Println(result)
     }
