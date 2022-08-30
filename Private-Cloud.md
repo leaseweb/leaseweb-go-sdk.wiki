@@ -16,7 +16,7 @@ Manage your private cloud with this API.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.PrivateCloudApi{}.ListPrivateClouds()
+    result, err := LSW.PrivateCloudApi{}.List()
     if err == nil {
         fmt.Println(result.PrivateClouds, result.Metadata)
     }
@@ -24,7 +24,7 @@ func example1() {
 
 func example2() {
     offset, limit := 2, 10
-    result, err := LSW.PrivateCloudApi{}.ListPrivateClouds(offset, limit)
+    result, err := LSW.PrivateCloudApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.PrivateClouds, result.Metadata)
     }
@@ -46,7 +46,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.PrivateCloudApi{}.GetPrivateCloud("private cloud id")
+    result, err := LSW.PrivateCloudApi{}.Get("private cloud id")
     if err == nil {
         fmt.Println(result)
     }
@@ -178,7 +178,7 @@ func example2() {
 
 ## Get cpu metrics
 
-**Return:** [`*CpuMetrics`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_cloud.go#L30), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PrivateCloudCpuMetrics`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_cloud.go#L30), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -211,7 +211,7 @@ func example2() {
 
 ## Get memory metrics
 
-**Return:** [`*MemoryMetrics`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_cloud.go#L39), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PrivateCloudMemoryMetrics`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_cloud.go#L39), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -245,7 +245,7 @@ func example2() {
 
 ## Get storage metrics
 
-**Return:** [`*StorageMetrics`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_cloud.go#L48), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PrivateCloudStorageMetrics`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_cloud.go#L48), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
