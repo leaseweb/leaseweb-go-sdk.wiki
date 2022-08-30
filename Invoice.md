@@ -17,7 +17,7 @@ Return an overview of all the invoices for the customer.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.InvoiceApi{}.ListInvoices()
+    result, err := LSW.InvoiceApi{}.List()
     if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
@@ -25,7 +25,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.InvoiceApi{}.ListInvoices(offset, limit)
+    result, err := LSW.InvoiceApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.Invoices, result.Metadata)
     }
@@ -33,10 +33,10 @@ func example2() {
 ```
 
 
-## Get ProForma
+## List ProForma
 Return an overview of contract items that will be invoiced as of the 1st of the upcoming month.
 
-**Return:** [`*ProForma`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L61), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*InvoiceProForma`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L61), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -51,7 +51,7 @@ Return an overview of contract items that will be invoiced as of the 1st of the 
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.InvoiceApi{}.GetProForma()
+    result, err := LSW.InvoiceApi{}.ListProForma()
     if err == nil {
         fmt.Println(result)
     }
@@ -59,7 +59,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.InvoiceApi{}.GetProForma(offset, limit)
+    result, err := LSW.InvoiceApi{}.ListProForma(offset, limit)
     if err == nil {
         fmt.Println(result)
     }
@@ -84,7 +84,7 @@ Return a single invoice for the customer.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.InvoiceApi{}.GetInvoice("invoice id")
+    result, err := LSW.InvoiceApi{}.Get("invoice id")
     if err == nil {
         fmt.Println(result)
     }
