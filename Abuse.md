@@ -16,7 +16,7 @@ Process your abuse reports with the Abuse API.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.AbuseApi{}.ListAbuseReports()
+    result, err := LSW.AbuseApi{}.List()
     if err == nil {
         fmt.Println(result.AbuseReports, result.Metadata)
     }
@@ -24,7 +24,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.AbuseApi{}.ListAbuseReports(offset, limit)
+    result, err := LSW.AbuseApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.AbuseReports, result.Metadata)
     }
@@ -45,7 +45,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.AbuseApi{}.GetAbuseReport("report id")
+    result, err := LSW.AbuseApi{}.Get("report id")
     if err == nil {
         fmt.Println(result)
     }
@@ -68,7 +68,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.AbuseApi{}.ListAbuseReportMessages("report id")
+    result, err := LSW.AbuseApi{}.ListMessages("report id")
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -76,7 +76,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.AbuseApi{}.ListAbuseReportMessages("report id", offset, limit)
+    result, err := LSW.AbuseApi{}.ListMessages("report id", offset, limit)
     if err == nil {
         fmt.Println(result.Messages, result.Metadata)
     }
@@ -98,7 +98,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.AbuseApi{}.CreateAbuseReportMessage("report id", "message body")
+    result, err := LSW.AbuseApi{}.CreateMessage("report id", "message body")
     if err == nil {
         fmt.Println(result)
     }
@@ -106,7 +106,7 @@ func example1() {
 ```
 
 ## List of resolution options
-**Return:** [`*Resolutions`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/abuse.go#L67), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*AbuseResolutions`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/abuse.go#L67), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name       | Type     | Required |
@@ -142,7 +142,7 @@ import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
     resolutions := []string{"CONTENT_REMOVED", "SUSPENDED"}
-    err := LSW.AbuseApi{}.ResolveAbuseReport("report id", resolutions)
+    err := LSW.AbuseApi{}.Resolve("report id", resolutions)
     if err == nil {
         fmt.Println("Done!")
     }
