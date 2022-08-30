@@ -15,7 +15,7 @@ Create private networks, add and remove servers with this API.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.PrivateNetworkingApi{}.ListPrivateNetworks()
+    result, err := LSW.PrivateNetworkingApi{}.List()
     if err == nil {
         fmt.Println(result.PrivateNetworks, result.Metadata)
     }
@@ -23,7 +23,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.PrivateNetworkingApi{}.ListPrivateNetworks(offset, limit)
+    result, err := LSW.PrivateNetworkingApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.PrivateNetworks, result.Metadata)
     }
@@ -44,7 +44,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.PrivateNetworkingApi{}.CreatePrivateNetwork("private network name")
+    result, err := LSW.PrivateNetworkingApi{}.Create("private network name")
     if err == nil {
         fmt.Println(result)
     }
@@ -65,7 +65,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.PrivateNetworkingApi{}.GetPrivateNetwork("private network id")
+    result, err := LSW.PrivateNetworkingApi{}.Get("private network id")
     if err == nil {
         fmt.Println(result)
     }
@@ -87,7 +87,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.PrivateNetworkingApi{}.UpdatePrivateNetwork("private network id", "new name")
+    result, err := LSW.PrivateNetworkingApi{}.Update("private network id", "new name")
     if err == nil {
         fmt.Println(result)
     }
@@ -108,7 +108,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    err := LSW.PrivateNetworkingApi{}.DeletePrivateNetwork("private network id")
+    err := LSW.PrivateNetworkingApi{}.Delete("private network id")
     if err == nil {
         fmt.Println("Done!")
     }
@@ -116,7 +116,7 @@ func example1() {
 ```
 
 ## List dhcp reservations
-**Return:** [`*DhcpReservations`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_networking.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PrivateNetworkingDhcpReservations`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_networking.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
@@ -147,7 +147,7 @@ func example2() {
 ```
 
 ## Create a dhcp reservation
-**Return:** [`*DhcpReservation`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_networking.go#L23), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PrivateNetworkingDhcpReservation`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/private_networking.go#L23), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
