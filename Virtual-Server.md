@@ -15,7 +15,7 @@ Control your virtual servers with the Virtual Servers API.
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.VirtualServerApi{}.ListVirtualServers()
+    result, err := LSW.VirtualServerApi{}.List()
     if err == nil {
         fmt.Println(result.VirtualServers, result.Metadata)
     }
@@ -23,7 +23,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 20
-    result, err := LSW.VirtualServerApi{}.ListVirtualServers(offset, limit)
+    result, err := LSW.VirtualServerApi{}.List(offset, limit)
     if err == nil {
         fmt.Println(result.VirtualServers, result.Metadata)
     }
@@ -44,7 +44,7 @@ func example2() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.VirtualServerApi{}.GetVirtualServer("virtual server id")
+    result, err := LSW.VirtualServerApi{}.Get("virtual server id")
     if err == nil {
         fmt.Println(result)
     }
@@ -66,7 +66,7 @@ func example1() {
 import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
 
 func example1() {
-    result, err := LSW.VirtualServerApi{}.UpdateVirtualServer("virtual server id", "new reference")
+    result, err := LSW.VirtualServerApi{}.Update("virtual server id", "new reference")
     if err == nil {
         fmt.Println(result)
     }
@@ -251,7 +251,7 @@ func example2() {
 ```
 
 ## List templates
-**Return:** [`*Templates`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L48), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServerTemplates`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L48), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
