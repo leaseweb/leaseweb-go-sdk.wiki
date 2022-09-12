@@ -1,7 +1,7 @@
 Manage your domain DNS records and e-mail addresses, aliases and more.
 
 
-## List Domains
+## List domains
 
 **Return:** [`*HostingDomains`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -33,7 +33,7 @@ func example2() {
 }
 ```
 
-## Get Domain
+## Get domain
 
 **Return:** [`*HostingDomain`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L19), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -56,7 +56,7 @@ func example1() {
 ```
 
 
-## Get Availability
+## Get availability
 
 **Return:** [`*HostingDomainAvailability`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L51), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -78,7 +78,7 @@ func example1() {
 }
 ```
 
-## List Nameservers
+## List nameservers
 
 **Return:** [`*HostingNameservers`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L57), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -111,7 +111,7 @@ func example2() {
 ```
 
 
-## Update Nameservers
+## Update nameservers
 
 **Return:** [`*HostingNameservers`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L57), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -135,7 +135,7 @@ func example1() {
 ```
 
 
-## Get Dns Security
+## Get dns security
 
 **Return:** [`*HostingDnsSecurity`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L68), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -157,7 +157,7 @@ func example1() {
 }
 ```
 
-## Update Dns Security
+## Update dns security
 
 **Return:** [`*HostingInfoMessageResponse`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
@@ -180,3 +180,62 @@ func example1() {
 }
 ```
 
+## List resource record sets
+
+**Return:** [`*HostingResourceRecordSets`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L89), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/resourceRecordSets
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ListResourceRecordSets("domain name")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 15
+    result, err := LSW.Hosting{}.ListResourceRecordSets("domain name", offset, limit)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+
+## Create resource record set
+
+**Return:** [`*HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/resourceRecordSets
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    params := map[string]interface{}{
+        "name": "name",
+        "type": "A",
+        "content": []string{"127.0.0.1"},
+        "ttl": 3600,
+    }
+    result, err := LSW.Hosting{}.CreateResourceRecordSet("domain name", params)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
