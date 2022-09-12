@@ -1,0 +1,1 @@
+Manage your domain DNS records and e-mail addresses, aliases and more. Version 1 only supports managing DNS records.
