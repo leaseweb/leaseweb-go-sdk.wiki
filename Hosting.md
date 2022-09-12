@@ -165,6 +165,7 @@ func example1() {
 | Name                | Type           | Required            |
 |---------------------|----------------|---------------------|
 | `domainName`        | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
 
 **Example:**
 ```golang
