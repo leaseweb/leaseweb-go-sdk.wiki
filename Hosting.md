@@ -360,3 +360,104 @@ func example1() {
     }
 }
 ```
+
+## List catch all
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/catchAll
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ListCatchAll("example.com")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update catch all
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/catchAll
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.UpdateCatchAll("example.com", map[string]interface{}{
+        destination: "dest",
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Create catch all
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/catchAll
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.CreateCatchAll("example.com", map[string]interface{}{
+        destination: "dest",
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete catch all
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/catchAll
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteCatchAll("domain name")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
