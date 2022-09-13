@@ -600,3 +600,36 @@ func example1() {
     }
 }
 ```
+
+
+## List domain forwards
+
+**Return:** [`*HostingEmailForwards`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L111), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `offset`            | `int`          | `false`             |
+| `limit`             | `int`          | `false`             |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/forwards
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ListDomainForwards("example.com")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 15
+    result, err := LSW.Hosting{}.ListDomainForwards("example.com", offset, limit)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
