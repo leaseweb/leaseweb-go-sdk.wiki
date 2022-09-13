@@ -239,3 +239,125 @@ func example1() {
     }
 }
 ```
+
+## Delete resource record sets
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/resourceRecordSets
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteResourceRecordSets("domain name")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Get resource record set
+
+**Return:** [`HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `name`              | `string`       | `true`              |
+| `type`              | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/resourceRecordSets/{name}/{type}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.GetResourceRecordSet("example.com", "example", "A")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update resource record set
+
+**Return:** [`HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `name`              | `string`       | `true`              |
+| `type`              | `string`       | `true`              |
+| `content`           | `[]string`     | `true`              |
+| `ttl`               | `int`          | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/resourceRecordSets/{name}/{type}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.UpdateResourceRecordSet("example.com", "example", "A", []string{"127.0.0.1"}, 3600)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete resource record set
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `name`              | `string`       | `true`              |
+| `type`              | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/resourceRecordSets/{name}/{type}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteResourceRecordSet("example.com", "example", "A")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
+
+## Validate resource record set
+
+**Return:** [`HostingInfoMessageResponse`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `name`              | `string`       | `true`              |
+| `type`              | `string`       | `true`              |
+| `content`           | `[]string`     | `true`              |
+| `ttl`               | `int`          | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/resourceRecordSets/validateSet
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ValidateResourceRecordSet("example.com", "example", "A", []string{"127.0.0.1"}, 3600)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
