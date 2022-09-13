@@ -239,7 +239,6 @@ func example1() {
     }
 }
 ```
-
 ## Delete resource record sets
 
 **Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
@@ -264,7 +263,7 @@ func example1() {
 
 ## Get resource record set
 
-**Return:** [`HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -288,7 +287,7 @@ func example1() {
 
 ## Update resource record set
 
-**Return:** [`HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -338,7 +337,7 @@ func example1() {
 
 ## Validate resource record set
 
-**Return:** [`HostingInfoMessageResponse`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingInfoMessageResponse`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
