@@ -898,7 +898,7 @@ func example1() {
 
 func example2() {
     offset, limit := 1, 15
-    result, err := LSW.Hosting{}.ListMailBoxes("example.com", "emailAddress", offset, limit)
+    result, err := LSW.Hosting{}. ListForwards("example.com", "emailAddress", offset, limit)
     if err == nil {
         fmt.Println(result)
     }
