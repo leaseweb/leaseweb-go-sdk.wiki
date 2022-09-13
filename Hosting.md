@@ -769,3 +769,105 @@ func example1() {
     }
 }
 ```
+
+
+
+## Get auto responder
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.GetAutoResponder("example.com", "email")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Create auto responder
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.CreateAutoResponder("example.com", "email", map[string]interface{}{
+        subject: "Hello",
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update auto responder
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.UpdateAutoResponder("example.com", "email", map[string]interface{
+        subject: "Hello again",
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete auto responder
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteAutoResponder("domain name", "email")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
