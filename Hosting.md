@@ -461,3 +461,142 @@ func example1() {
     }
 }
 ```
+
+
+
+## List email aliases
+
+**Return:** [`*HostingEmailAliases`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L105), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `offset`            | `int`          | `false`             |
+| `limit`             | `int`          | `false`             |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/emailAliases
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ListEmailAliases("example.com")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 15
+    result, err := LSW.Hosting{}.ListEmailAliases("example.com", offset, limit)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Get email alias
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `source`            | `string`       | `true`              |
+| `destination`       | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/emailAliases/{source}/{destination}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.GetEmailAlias("example.com", "source", "destination")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Create email alias
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/emailAliases
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.CreateEmailAlias("example.com", map[string]interface{}{
+        destination: "dest",
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update email alias
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `source`            | `string`       | `true`              |
+| `destination`       | `string`       | `true`              |
+| `params`            | `map[string]bool`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/emailAliases/{source}/{destination}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.UpdateEmailAlias("example.com", "source", "destination", map[string]bool{
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete email alias
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `source`            | `string`       | `true`              |
+| `destination`       | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/emailAliases/{source}/{destination}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteEmailAlias("domain name", "source", "destination")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
