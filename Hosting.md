@@ -633,3 +633,139 @@ func example2() {
     }
 }
 ```
+
+
+
+
+## List email mailboxes
+
+**Return:** [`*HostingEmailMailboxes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L117), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `offset`            | `int`          | `false`             |
+| `limit`             | `int`          | `false`             |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ListMailBoxes("example.com")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 15
+    result, err := LSW.Hosting{}.ListMailBoxes("example.com", offset, limit)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Get email mailbox
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.GetMailBox("example.com", "email")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Create email mailbox
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/mailboxes
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.CreateMailBox("example.com", map[string]interface{}{
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update email mailbox
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.UpdateMailBox("example.com", "email", map[string]bool{
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete email mailbox
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/mailboxes/{emailAddress}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteMailBox("domain name", "email")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
