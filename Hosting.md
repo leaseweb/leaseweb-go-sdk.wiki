@@ -871,3 +871,140 @@ func example1() {
     }
 }
 ```
+
+## List forwards
+
+**Return:** [`*HostingEmailForwards`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L111), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `offset`            | `int`          | `false`             |
+| `limit`             | `int`          | `false`             |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}/forwards
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.ListForwards("example.com", "emailAddress")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+
+func example2() {
+    offset, limit := 1, 15
+    result, err := LSW.Hosting{}.ListMailBoxes("example.com", "emailAddress", offset, limit)
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Get forward
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}/forwards/{destination}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.GetForward("example.com", "email")
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Create forward
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `params`            | `map[string]interface{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/mailboxes/{emailAddress}/forwards
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.CreateForward("example.com", "email", map[string]interface{}{
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Update forward
+
+**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `destination`       | `string`       | `true`              |
+| `params`            | `map[string]bool{}`       | `true`              |
+
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}/forwards/{destination}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    result, err := LSW.Hosting{}.UpdateForward("example.com", "email", "dest", map[string]bool{
+        spamChecksEnabled: false,
+        virusChecksEnabled: true,
+    })
+    if err == nil {
+        fmt.Println(result)
+    }
+}
+```
+
+## Delete forward
+
+**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+
+**Arguments:**
+| Name                | Type           | Required            |
+|---------------------|----------------|---------------------|
+| `domainName`        | `string`       | `true`              |
+| `emailAddress`      | `string`       | `true`              |
+| `destination`       | `string`       | `true`              |
+
+**Example:**
+```golang
+// https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/mailboxes/{emailAddress}/forwards/{destination}
+import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+
+func example1() {
+    err := LSW.Hosting{}.DeleteForward("domain name", "email", "destination")
+    if err == nil {
+        fmt.Println("Done!")
+    }
+}
+```
