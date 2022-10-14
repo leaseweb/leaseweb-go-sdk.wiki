@@ -1,7 +1,7 @@
 Process your abuse reports with the Abuse API.
 
 ## List reports
-**Return:** [`*AbuseReports`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/abuse.go#L45), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*AbuseReports`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/abuse.go#L45), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type     | Required |
@@ -13,7 +13,7 @@ Process your abuse reports with the Abuse API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#tag/Abuse-reports
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.AbuseApi{}.List()
@@ -32,7 +32,7 @@ func example2() {
 ```
 
 ## Get a report
-**Return:** [`*AbuseReport`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/abuse.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*AbuseReport`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/abuse.go#L15), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name        | Type     | Required |
@@ -42,7 +42,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/get/reports/{reportId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.AbuseApi{}.Get("report id")
@@ -53,7 +53,7 @@ func example1() {
 ```
 
 ## List abuse report messages
-**Return:** [`*AbuseMessages`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/abuse.go#L57), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*AbuseMessages`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/abuse.go#L57), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type     | Required |
@@ -65,7 +65,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/get/reports/{reportId}/messages
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.AbuseApi{}.ListMessages("report id")
@@ -84,7 +84,7 @@ func example2() {
 ```
 
 ## Create an abuse report message
-**Return:** `[]string`, [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** `[]string`, [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name        | Type     | Required |
@@ -95,7 +95,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/post/reports/{reportId}/messages
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.AbuseApi{}.CreateMessage("report id", "message body")
@@ -106,7 +106,7 @@ func example1() {
 ```
 
 ## List of resolution options
-**Return:** [`*AbuseResolutions`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/abuse.go#L67), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*AbuseResolutions`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/abuse.go#L67), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name       | Type     | Required |
@@ -116,7 +116,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/get/reports/{reportId}/resolutions
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.AbuseApi{}.ListResolutionOptions("report id")
@@ -127,7 +127,7 @@ func example1() {
 ```
 
 ## Resolution abuse report
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name       | Type     | Required |
@@ -138,7 +138,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/abuse_v1.html#operation/post/reports/{reportId}/resolve
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     resolutions := []string{"CONTENT_REMOVED", "SUSPENDED"}
