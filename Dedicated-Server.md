@@ -1,7 +1,7 @@
 Fully manage your dedicated servers.
 
 ## List servers
-**Return:** [`*DedicatedServers`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServers`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -18,7 +18,7 @@ Fully manage your dedicated servers.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.List()
@@ -37,7 +37,7 @@ func example2() {
 ```
 
 ## Get a server
-**Return:** [`*DedicatedServer`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServer`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L18), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -47,7 +47,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.Get("12345")
@@ -58,7 +58,7 @@ func example1() {
 ```
 
 ## Update a server
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -69,7 +69,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"reference": "database-server"}
@@ -82,7 +82,7 @@ func example1() {
 
 
 ## Get hardware information
-**Return:** [`*DedicatedServerHardware`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L68), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerHardware`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L68), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -92,7 +92,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-hardwareinfo
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetHardwareInformation("12345")
@@ -103,7 +103,7 @@ func example1() {
 ```
 
 ## List Ips
-**Return:** [`*Ips`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ips`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -119,7 +119,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListIps("server id")
@@ -139,7 +139,7 @@ func example2() {
 
 
 ## Get an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -150,7 +150,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetIp("server id", "127.0.0.1")
@@ -162,7 +162,7 @@ func example1() {
 
 
 ## Update an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -174,7 +174,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"detectionProfile":"ADVANCED_LOW_UDP", "reverseLookup":"domain.example.com"}
@@ -186,7 +186,7 @@ func example1() {
 ```
 
 ## Null route an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -197,7 +197,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-null
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.NullRouteAnIp("server id", "127.0.0.1")
@@ -209,7 +209,7 @@ func example1() {
 
 
 ## Remove null route an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -220,7 +220,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ips-unnull
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.RemoveNullRouteAnIp("server id", "127.0.0.1")
@@ -231,7 +231,7 @@ func example1() {
 ```
 
 ## List null route history
-**Return:** [`*NullRoutes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NullRoutes`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -243,7 +243,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-nullroutehistory
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListNullRoutes("server id")
@@ -262,7 +262,7 @@ func example2() {
 ```
 
 ## List network interfaces
-**Return:** [`*DedicatedServerNetworkInterfaces`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L287), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerNetworkInterfaces`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L287), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -274,7 +274,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListNetworkInterfaces("server id")
@@ -293,7 +293,7 @@ func example2() {
 ```
 
 ## Close all network interfaces
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -303,7 +303,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-close
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.CloseAllNetworkInterfaces("server id")
@@ -314,7 +314,7 @@ func example1() {
 ```
 
 ## Open all network interfaces
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -324,7 +324,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-open
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.OpenAllNetworkInterfaces("server id")
@@ -335,7 +335,7 @@ func example1() {
 ```
 
 ## Get a network interface
-**Return:** [`*DedicatedServerNetworkInterface`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L292), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerNetworkInterface`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L292), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -346,7 +346,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-list-type
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetNetworkInterface("server id", "internal")
@@ -358,7 +358,7 @@ func example1() {
 
 
 ## Close a network interface
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -369,7 +369,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-close-type
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.CloseNetworkInterface("server id", "internal")
@@ -380,7 +380,7 @@ func example1() {
 ```
 
 ## Open a network interface
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -391,7 +391,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-networkinterfaces-open-type
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.OpenNetworkInterface("server id", "internal")
@@ -402,7 +402,7 @@ func example1() {
 ```
 
 ## Delete server from private network
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -413,7 +413,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-privatenetworks-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.DeleteServerFromPrivateNetwork("server id", "private network id")
@@ -424,7 +424,7 @@ func example1() {
 ```
 
 ## Add server to private network
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -436,7 +436,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-privatenetworks-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.AddServerToPrivateNetwork("server id", "private network id", 100)
@@ -447,7 +447,7 @@ func example1() {
 ```
 
 ## Delete a dhcp reservation
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -457,7 +457,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.DeleteDhcpReservation("server id")
@@ -468,7 +468,7 @@ func example1() {
 ```
 
 ## List dhcp reservations
-**Return:** [`*DedicatedServerDhcpReservations`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L301), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerDhcpReservations`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L301), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -480,7 +480,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListDhcpReservation("server id")
@@ -499,7 +499,7 @@ func example2() {
 ```
 
 ## Create a dhcp reservation
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -510,7 +510,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-leases-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"bootfile":"file.txt", "hostname":"blah balh"}
@@ -522,7 +522,7 @@ func example1() {
 ```
 
 ## Cancel active job
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -532,7 +532,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-cancelactivejob
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.CancelActiveJob("server id")
@@ -543,7 +543,7 @@ func example1() {
 ```
 
 ## Expire active job
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -553,7 +553,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-expireactivejob
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ExpireActiveJob("server id")
@@ -564,7 +564,7 @@ func example1() {
 ```
 
 ## Lunch hardware scan
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -575,7 +575,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-hardwarescan
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"callbackUrl":"url.com", "powerCycle": false}
@@ -587,7 +587,7 @@ func example1() {
 ```
 
 ## Lunch installation
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -598,7 +598,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-install
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"operatingSystemId":"operating system id"}
@@ -610,7 +610,7 @@ func example1() {
 ```
 
 ## Lunch ipmi rest
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -621,7 +621,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ipmireset
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"callbackUrl":"url.com"}
@@ -634,7 +634,7 @@ func example1() {
 
 
 ## Lunch rescue mode
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -645,7 +645,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-rescuemode
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{"rescueImageId":"GRML"}
@@ -657,7 +657,7 @@ func example1() {
 ```
 
 ## List jobs
-**Return:** [`*DedicatedServerJobs`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L325), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJobs`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L325), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -669,7 +669,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-jobs-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListJobs("server id")
@@ -689,7 +689,7 @@ func example2() {
 
 
 ## Get a job
-**Return:** [`*DedicatedServerJob`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerJob`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L330), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -700,7 +700,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-jobs-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetJob("server id", "job id")
@@ -712,7 +712,7 @@ func example1() {
 
 ## List credentials
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name           | Type       | Required    |
@@ -724,7 +724,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListCredentials("server id")
@@ -744,7 +744,7 @@ func example2() {
 
 ## Create a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -757,7 +757,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.CreateCredential("server id", "OPERATING_SYSTEM", "admin", "admin pass")
@@ -769,7 +769,7 @@ func example1() {
 
 ## List credentials by type
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -782,7 +782,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-list-type
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListCredentialsByType("server id", "OPERATING_SYSTEM")
@@ -802,7 +802,7 @@ func example2() {
 
 ## Delete a credential
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -814,7 +814,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
@@ -826,7 +826,7 @@ func example1() {
 
 ## Get a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -838,7 +838,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
@@ -850,7 +850,7 @@ func example1() {
 
 ## Update a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -863,7 +863,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-credentials-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.UpdateCredential("server id", "OPERATING_SYSTEM", "admin", "new pass")
@@ -876,7 +876,7 @@ func example1() {
 
 ## Get data traffic metrics
 
-**Return:** [`*DataTrafficMetricsV1`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L100), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DataTrafficMetricsV1`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L100), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -890,7 +890,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-metrics-datatraffic
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetDataTrafficMetrics("server id")
@@ -910,7 +910,7 @@ func example2() {
 
 ## Get bandwidth metrics
 
-**Return:** [`*BandWidthMetric`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L95), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*BandWidthMetric`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L95), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -924,7 +924,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-metrics-bandwidth
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetBandWidthMetrics("server id")
@@ -942,7 +942,7 @@ func example2() {
 ```
 
 ## List bandwidth notification settings
-**Return:** [`*BandWidthNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L214), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*BandWidthNotificationSettings`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L214), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -954,7 +954,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListBandWidthNotificationSettings("server id")
@@ -973,7 +973,7 @@ func example2() {
 ```
 
 ## Create a bandwidth notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -986,7 +986,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.CreateBandWidthNotificationSetting("server id", "DAILY", "1", "Gbps")
@@ -997,7 +997,7 @@ func example1() {
 ```
 
 ## Delete a bandwidth notification setting
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1008,7 +1008,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.DeleteBandWidthNotificationSetting("server id", "notification id")
@@ -1019,7 +1019,7 @@ func example1() {
 ```
 
 ## Get a bandwidth notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1030,7 +1030,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetBandWidthNotificationSetting("server id", "notification id")
@@ -1042,7 +1042,7 @@ func example1() {
 
 
 ## Update a bandwidth notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1054,7 +1054,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-bandwidth-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"frequency": "WEEKLY"}
@@ -1068,7 +1068,7 @@ func example1() {
 
 
 ## List datatrrafic notification settings
-**Return:** [`*DataTrafficNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L219), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DataTrafficNotificationSettings`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L219), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1080,7 +1080,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListDataTrafficNotificationSettings("server id")
@@ -1099,7 +1099,7 @@ func example2() {
 ```
 
 ## Create a datatrrafic notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1112,7 +1112,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.CreateDataTrafficNotificationSetting("server id", "DAILY", "1", "Gbps")
@@ -1123,7 +1123,7 @@ func example1() {
 ```
 
 ## Delete a datatrrafic notification setting
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1134,7 +1134,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.DeleteDataTrafficNotificationSetting("server id", "notification id")
@@ -1145,7 +1145,7 @@ func example1() {
 ```
 
 ## Get a datatrrafic notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1156,7 +1156,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetDataTrafficNotificationSetting("server id", "notification id")
@@ -1168,7 +1168,7 @@ func example1() {
 
 
 ## Update a datatrrafic notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1180,7 +1180,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-notificationsettings-datatraffic-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"frequency": "WEEKLY"}
@@ -1192,7 +1192,7 @@ func example1() {
 ```
 
 ## Get DDOS notification settings
-**Return:** [`*DdosNotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L209), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DdosNotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L209), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1202,7 +1202,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetDdosNotificationSetting("server id")
@@ -1213,7 +1213,7 @@ func example1() {
 ```
 
 ## Update DDOS notification settings
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1224,7 +1224,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-ddosnotificationsettings-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"nulling": "ENABLED"}
@@ -1238,7 +1238,7 @@ func example1() {
 
 ## Power cycle server
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -1248,7 +1248,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-powercycle
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.PowerCycleServer("server id")
@@ -1260,7 +1260,7 @@ func example1() {
 
 ## Power off server
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -1270,7 +1270,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-poweroff
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.PowerOffServer("server id")
@@ -1283,7 +1283,7 @@ func example1() {
 
 ## Power on server
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -1293,7 +1293,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-poweron
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedServerApi{}.PowerOnServer("server id")
@@ -1305,7 +1305,7 @@ func example1() {
 
 ## Get power status
 
-**Return:** [`*PowerStatus`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L255), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PowerStatus`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L255), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -1315,7 +1315,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/servers-powerinfo
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetPowerStatus("server id")
@@ -1327,7 +1327,7 @@ func example1() {
 
 
 ## List operating systems
-**Return:** [`*DedicatedServerOperatingSystems`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L411), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerOperatingSystems`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L411), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1339,7 +1339,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListOperatingSystems()
@@ -1358,7 +1358,7 @@ func example2() {
 ```
 
 ## Get an operating system
-**Return:** [`*DedicatedServerOperatingSystem`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L416), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerOperatingSystem`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L416), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1369,7 +1369,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.GetOperatingSystem("operating system id", "control panel id")
@@ -1380,7 +1380,7 @@ func example1() {
 ```
 
 ## List control panels
-**Return:** [`*DedicatedServerControlPanels`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L443), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerControlPanels`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L443), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1392,7 +1392,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/operatingsystems-controlpanels-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListControlPanels()
@@ -1412,7 +1412,7 @@ func example2() {
 
 
 ## List rescue images
-**Return:** [`*DedicatedServerRescueImages`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_server.go#L439), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedServerRescueImages`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_server.go#L439), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -1423,7 +1423,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedservers_v2.html#operation/rescueimages-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedServerApi{}.ListRescueImages()
