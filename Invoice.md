@@ -3,7 +3,7 @@ Get your invoice data with this Invoice API.
 ## List Invoices
 Return an overview of all the invoices for the customer.
 
-**Return:** [`*Invoices`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L56), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Invoices`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/invoice.go#L56), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -14,7 +14,7 @@ Return an overview of all the invoices for the customer.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/invoices-list-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.InvoiceApi{}.List()
@@ -36,7 +36,7 @@ func example2() {
 ## List ProForma
 Return an overview of contract items that will be invoiced as of the 1st of the upcoming month.
 
-**Return:** [`*InvoiceProForma`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L61), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*InvoiceProForma`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/invoice.go#L61), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -48,7 +48,7 @@ Return an overview of contract items that will be invoiced as of the 1st of the 
 
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/proforma-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.InvoiceApi{}.ListProForma()
@@ -70,7 +70,7 @@ func example2() {
 ## Get Invoice
 Return a single invoice for the customer.
 
-**Return:** [`*Invoice`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/invoice.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Invoice`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/invoice.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type    | Required |
@@ -81,7 +81,7 @@ Return a single invoice for the customer.
 
 ```golang
 // https://developer.leaseweb.com/api-docs/invoice_v1.html#operation/invoices-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.InvoiceApi{}.Get("invoice id")
