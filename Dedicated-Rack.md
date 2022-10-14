@@ -2,7 +2,7 @@ Manage your dedicated racks with this API.
 
 
 ## List dedicated racks
-**Return:** [`*DedicatedRacks`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_rack.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedRacks`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_rack.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -15,7 +15,7 @@ Manage your dedicated racks with this API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.List()
@@ -34,7 +34,7 @@ func example2() {
 ```
 
 ## Get a dedicated rack
-**Return:** [`*DedicatedRack`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_rack.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedRack`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_rack.go#L18), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -44,7 +44,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.Get("private rack id")
@@ -55,7 +55,7 @@ func example1() {
 ```
 
 ## Update a server
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -66,7 +66,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedRackApi{}.Update("12345", "database-server")
@@ -78,7 +78,7 @@ func example1() {
 
 
 ## List Ips
-**Return:** [`*Ips`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ips`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -94,7 +94,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/ips
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.ListIps("private rack id")
@@ -114,7 +114,7 @@ func example2() {
 
 
 ## Get an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -125,7 +125,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/ips/{ip}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetIp("private rack id", "127.0.0.1")
@@ -137,7 +137,7 @@ func example1() {
 
 
 ## Update an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -149,7 +149,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/ips/{ip}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"detectionProfile":"ADVANCED_LOW_UDP", "reverseLookup":"domain.example.com"}
@@ -161,7 +161,7 @@ func example1() {
 ```
 
 ## Null route an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -172,7 +172,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/ips/{ip}/null
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.NullRouteAnIp("private rack id", "127.0.0.1")
@@ -184,7 +184,7 @@ func example1() {
 
 
 ## Remove null route an Ip
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -195,7 +195,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/ips/{ip}/unnull
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.RemoveNullRouteAnIp("private rack id", "127.0.0.1")
@@ -206,7 +206,7 @@ func example1() {
 ```
 
 ## List null route history
-**Return:** [`*NullRoutes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NullRoutes`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -218,7 +218,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/nullRouteHistory
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.ListNullRouteHistory("private rack id")
@@ -239,7 +239,7 @@ func example2() {
 
 ## List credentials
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name           | Type       | Required    |
@@ -251,7 +251,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/credentials
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.ListCredentials("private rack id")
@@ -271,7 +271,7 @@ func example2() {
 
 ## Create a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -284,7 +284,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/credentials
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.CreateCredential("private rack id", "OPERATING_SYSTEM", "admin", "admin pass")
@@ -296,7 +296,7 @@ func example1() {
 
 ## List credentials by type
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -309,7 +309,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/credentials/{type}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.ListCredentialsByType("private rack id", "OPERATING_SYSTEM")
@@ -329,7 +329,7 @@ func example2() {
 
 ## Delete a credential
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -341,7 +341,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/delete/privateRacks/{privateRackId}/credentials/{type}/{username}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedRackApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
@@ -353,7 +353,7 @@ func example1() {
 
 ## Get a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -365,7 +365,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/credentials/{type}/{username}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
@@ -377,7 +377,7 @@ func example1() {
 
 ## Update a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -390,7 +390,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/credentials/{type}/{username}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.UpdateCredential("private rack id", "OPERATING_SYSTEM", "admin", "new pass")
@@ -403,7 +403,7 @@ func example1() {
 
 ## Get data traffic metrics
 
-**Return:** [`*DataTrafficMetricsV1`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L100), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DataTrafficMetricsV1`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L100), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -417,7 +417,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/metrics/datatraffic
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetDataTrafficMetrics("private rack id")
@@ -437,7 +437,7 @@ func example2() {
 
 ## Get bandwidth metrics
 
-**Return:** [`*BandWidthMetric`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L95), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*BandWidthMetric`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L95), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -451,7 +451,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/metrics/bandwidth
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetBandWidthMetrics("private rack id")
@@ -470,7 +470,7 @@ func example2() {
 
 
 ## Get DDOS notification settings
-**Return:** [`*DdosNotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L209), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DdosNotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L209), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -480,7 +480,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/ddos
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetDdosNotificationSetting("private rack id")
@@ -491,7 +491,7 @@ func example1() {
 ```
 
 ## Update DDOS notification settings
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -502,7 +502,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/ddos
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"nulling": "ENABLED"}
@@ -515,7 +515,7 @@ func example1() {
 
 
 ## List bandwidth notification settings
-**Return:** [`*BandWidthNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L214), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*BandWidthNotificationSettings`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L214), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -527,7 +527,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/bandwidth
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.ListBandWidthNotificationSettings("private rack id")
@@ -546,7 +546,7 @@ func example2() {
 ```
 
 ## Create a bandwidth notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -559,7 +559,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/notificationSettings/bandwidth
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.CreateBandWidthNotificationSetting("private rack id", "DAILY", "1", "Gbps")
@@ -570,7 +570,7 @@ func example1() {
 ```
 
 ## Delete a bandwidth notification setting
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -581,7 +581,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/delete/privateRacks/{privateRackId}/notificationSettings/bandwidth/{notificationId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedRackApi{}.DeleteBandWidthNotificationSetting("private rack id", "notification id")
@@ -592,7 +592,7 @@ func example1() {
 ```
 
 ## Get a bandwidth notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -603,7 +603,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/bandwidth/{notificationId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetBandWidthNotificationSetting("private rack id", "notification id")
@@ -614,7 +614,7 @@ func example1() {
 ```
 
 ## Update a bandwidth notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -626,7 +626,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/bandwidth/{notificationId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"frequency": "WEEKLY"}
@@ -638,7 +638,7 @@ func example1() {
 ```
 
 ## List datatrrafic notification settings
-**Return:** [`*DataTrafficNotificationSettings`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L219), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DataTrafficNotificationSettings`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L219), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -650,7 +650,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/datatraffic
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.ListDataTrafficNotificationSettings("private rack id")
@@ -669,7 +669,7 @@ func example2() {
 ```
 
 ## Create a datatrrafic notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -682,7 +682,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/post/privateRacks/{privateRackId}/notificationSettings/datatraffic
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.CreateDataTrafficNotificationSetting("private rack id", "DAILY", "1", "Gbps")
@@ -693,7 +693,7 @@ func example1() {
 ```
 
 ## Delete a datatrrafic notification setting
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -704,7 +704,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/delete/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedRackApi{}.DeleteDataTrafficNotificationSetting("private rack id", "notification id")
@@ -715,7 +715,7 @@ func example1() {
 ```
 
 ## Get a datatrrafic notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -726,7 +726,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/get/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedRackApi{}.GetDataTrafficNotificationSetting("private rack id", "notification id")
@@ -737,7 +737,7 @@ func example1() {
 ```
 
 ## Update a datatrrafic notification setting
-**Return:** [`*NotificationSetting`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NotificationSetting`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L224), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                       | Type       | Required   |
@@ -749,7 +749,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatedRacks_v2.html#operation/put/privateRacks/{privateRackId}/notificationSettings/datatraffic/{notificationId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"frequency": "WEEKLY"}
