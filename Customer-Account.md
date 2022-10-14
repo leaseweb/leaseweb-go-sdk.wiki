@@ -2,12 +2,12 @@ View your account information and manage your contacts.
 
 ## Get a customer account
 
-**Return:** [`*CustomerAccount`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccount`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L15), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/account-details-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.CustomerAccountApi{}.Get()
@@ -19,17 +19,17 @@ func example1() {
 
 ## Update a customer account
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type       | Required  |
 |-----------|------------|-----------|
-| `address` | [`CustomerAccountAddress`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L22)  | `true`    |
+| `address` | [`CustomerAccountAddress`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L22)  | `true`    |
 
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/account-details-update-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.CustomerAccountApi{}.Update(LSW.CustomerAccountAddress{"City": "Amsterdam"})
@@ -41,7 +41,7 @@ func example1() {
 
 ## List customer contacts
 
-**Return:** [`*CustomerAccountContacts`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L32), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccountContacts`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L32), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
@@ -55,7 +55,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-list-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.CustomerAccountApi{}.ListContacts()
@@ -74,18 +74,18 @@ func example2() {
 
 ## Create a customer contact
 
-**Return:** [`*CustomerAccountContact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccountContact`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
 | Name           | Type       | Required  |
 |----------------|------------|-----------|
-| `contact`      | [`CustomerAccountContact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37)      | `true`   |
+| `contact`      | [`CustomerAccountContact`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L37)      | `true`   |
 
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-create-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     newContact := LSW.CustomerAccountContact{
@@ -106,7 +106,7 @@ func example1() {
 
 ## Remove a customer contact
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
@@ -117,7 +117,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.CustomerAccountApi{}.DeleteContact("contact id")
@@ -129,7 +129,7 @@ func example1() {
 
 ## Get a customer contact
 
-**Return:** [`*CustomerAccountContact`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*CustomerAccountContact`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L37), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 
 **Arguments:**
@@ -140,7 +140,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.CustomerAccountApi{}.GetContact("contact id")
@@ -152,21 +152,21 @@ func example1() {
 
 ## Update a customer contact
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name           | Type       | Required  |
 |----------------|------------|-----------|
 | `contactId`    | `string`   | `true`    |
-| `phone`        | [`CustomerAccountPhone`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `true`    |
+| `phone`        | [`CustomerAccountPhone`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `true`    |
 | `roles`    | `[]string`   | `true`    |
-| `mobile`    | [`CustomerAccountPhone`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `false`    |
+| `mobile`    | [`CustomerAccountPhone`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/customer_account.go#L49)   | `false`    |
 | `description`    | `string`   | `false`    |
 
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-update-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.CustomerAccountApi{}.UpdateContact(
@@ -185,7 +185,7 @@ func example1() {
 
 ## Assign primary roles to contact
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name           | Type       | Required  |
@@ -196,7 +196,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/customeraccount-api.html#operation/contacts-assign-primary-roles-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     roles := []string{"GENERAL", "TECHNICAL"}
