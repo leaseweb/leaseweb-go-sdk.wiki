@@ -3,7 +3,7 @@ Manage your domain DNS records and e-mail addresses, aliases and more.
 
 ## List domains
 
-**Return:** [`*HostingDomains`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingDomains`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -15,7 +15,7 @@ Manage your domain DNS records and e-mail addresses, aliases and more.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListDomains()
@@ -35,7 +35,7 @@ func example2() {
 
 ## Get domain
 
-**Return:** [`*HostingDomain`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L19), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingDomain`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L19), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -45,7 +45,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetDomain("domain name")
@@ -58,7 +58,7 @@ func example1() {
 
 ## Get availability
 
-**Return:** [`*HostingDomainAvailability`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L51), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingDomainAvailability`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L51), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -68,7 +68,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/available
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetAvailability("domain name")
@@ -80,7 +80,7 @@ func example1() {
 
 ## List nameservers
 
-**Return:** [`*HostingNameservers`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L57), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingNameservers`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L57), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -92,7 +92,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/nameservers
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListNameservers("domain name")
@@ -113,7 +113,7 @@ func example2() {
 
 ## Update nameservers
 
-**Return:** [`*HostingNameservers`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L57), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingNameservers`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L57), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -124,7 +124,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/nameservers
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateNameservers("domain name", []string{"ns1.example.com", "ns2.example.com"})
@@ -137,7 +137,7 @@ func example1() {
 
 ## Get dns security
 
-**Return:** [`*HostingDnsSecurity`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L68), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingDnsSecurity`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L68), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -147,7 +147,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/dnssec
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetDnsSecurity("domain name")
@@ -159,7 +159,7 @@ func example1() {
 
 ## Update dns security
 
-**Return:** [`*HostingInfoMessageResponse`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingInfoMessageResponse`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -170,7 +170,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/dnssec
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateDnsSecurity("domain name", map[string]interface{}{"status":"ENABLED"})
@@ -182,7 +182,7 @@ func example1() {
 
 ## List resource record sets
 
-**Return:** [`*HostingResourceRecordSets`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L89), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingResourceRecordSets`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L89), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -192,7 +192,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/resourceRecordSets
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListResourceRecordSets("domain name")
@@ -213,7 +213,7 @@ func example2() {
 
 ## Create resource record set
 
-**Return:** [`*HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingResourceRecordSet`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -224,7 +224,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/resourceRecordSets
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]interface{}{
@@ -241,7 +241,7 @@ func example1() {
 ```
 ## Delete resource record sets
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -251,7 +251,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/resourceRecordSets
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteResourceRecordSets("domain name")
@@ -263,7 +263,7 @@ func example1() {
 
 ## Get resource record set
 
-**Return:** [`*HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingResourceRecordSet`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -275,7 +275,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/resourceRecordSets/{name}/{type}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetResourceRecordSet("example.com", "example", "A")
@@ -287,7 +287,7 @@ func example1() {
 
 ## Update resource record set
 
-**Return:** [`*HostingResourceRecordSet`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingResourceRecordSet`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L96), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -301,7 +301,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/resourceRecordSets/{name}/{type}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateResourceRecordSet("example.com", "example", "A", []string{"127.0.0.1"}, 3600)
@@ -313,7 +313,7 @@ func example1() {
 
 ## Delete resource record set
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -325,7 +325,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/resourceRecordSets/{name}/{type}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteResourceRecordSet("example.com", "example", "A")
@@ -337,7 +337,7 @@ func example1() {
 
 ## Validate resource record set
 
-**Return:** [`*HostingInfoMessageResponse`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingInfoMessageResponse`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L85), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -351,7 +351,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/resourceRecordSets/validateSet
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ValidateResourceRecordSet("example.com", "example", "A", []string{"127.0.0.1"}, 3600)
@@ -363,7 +363,7 @@ func example1() {
 
 ## List catch all
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -374,7 +374,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/catchAll
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListCatchAll("example.com")
@@ -386,7 +386,7 @@ func example1() {
 
 ## Update catch all
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -398,7 +398,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/catchAll
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateCatchAll("example.com", map[string]interface{}{
@@ -414,7 +414,7 @@ func example1() {
 
 ## Create catch all
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -426,7 +426,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/catchAll
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.CreateCatchAll("example.com", map[string]interface{}{
@@ -442,7 +442,7 @@ func example1() {
 
 ## Delete catch all
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -452,7 +452,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/catchAll
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteCatchAll("domain name")
@@ -466,7 +466,7 @@ func example1() {
 
 ## List email aliases
 
-**Return:** [`*HostingEmailAliases`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L105), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmailAliases`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L105), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -478,7 +478,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/emailAliases
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListEmailAliases("example.com")
@@ -498,7 +498,7 @@ func example2() {
 
 ## Get email alias
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -510,7 +510,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/emailAliases/{source}/{destination}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetEmailAlias("example.com", "source", "destination")
@@ -522,7 +522,7 @@ func example1() {
 
 ## Create email alias
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -534,7 +534,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/emailAliases
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.CreateEmailAlias("example.com", map[string]interface{}{
@@ -550,7 +550,7 @@ func example1() {
 
 ## Update email alias
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -564,7 +564,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/emailAliases/{source}/{destination}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateEmailAlias("example.com", "source", "destination", map[string]bool{
@@ -579,7 +579,7 @@ func example1() {
 
 ## Delete email alias
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -591,7 +591,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/emailAliases/{source}/{destination}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteEmailAlias("domain name", "source", "destination")
@@ -604,7 +604,7 @@ func example1() {
 
 ## List domain forwards
 
-**Return:** [`*HostingEmailForwards`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L111), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmailForwards`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L111), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -616,7 +616,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/forwards
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListDomainForwards("example.com")
@@ -639,7 +639,7 @@ func example2() {
 
 ## List email mailboxes
 
-**Return:** [`*HostingEmailMailboxes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L117), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmailMailboxes`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L117), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -651,7 +651,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListMailBoxes("example.com")
@@ -671,7 +671,7 @@ func example2() {
 
 ## Get email mailbox
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -682,7 +682,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetMailBox("example.com", "email")
@@ -694,7 +694,7 @@ func example1() {
 
 ## Create email mailbox
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -706,7 +706,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/mailboxes
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.CreateMailBox("example.com", map[string]interface{}{
@@ -721,7 +721,7 @@ func example1() {
 
 ## Update email mailbox
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -734,7 +734,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateMailBox("example.com", "email", map[string]bool{
@@ -749,7 +749,7 @@ func example1() {
 
 ## Delete email mailbox
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -760,7 +760,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/mailboxes/{emailAddress}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteMailBox("domain name", "email")
@@ -774,7 +774,7 @@ func example1() {
 
 ## Get auto responder
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -785,7 +785,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetAutoResponder("example.com", "email")
@@ -797,7 +797,7 @@ func example1() {
 
 ## Create auto responder
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -810,7 +810,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.CreateAutoResponder("example.com", "email", map[string]interface{}{
@@ -824,7 +824,7 @@ func example1() {
 
 ## Update auto responder
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -837,7 +837,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateAutoResponder("example.com", "email", map[string]interface{
@@ -851,7 +851,7 @@ func example1() {
 
 ## Delete auto responder
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -862,7 +862,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/mailboxes/{emailAddress}/autoResponder
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteAutoResponder("domain name", "email")
@@ -874,7 +874,7 @@ func example1() {
 
 ## List forwards
 
-**Return:** [`*HostingEmailForwards`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L111), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmailForwards`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L111), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -887,7 +887,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}/forwards
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.ListForwards("example.com", "emailAddress")
@@ -907,7 +907,7 @@ func example2() {
 
 ## Get forward
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -918,7 +918,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/get/domains/{domainName}/mailboxes/{emailAddress}/forwards/{destination}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.GetForward("example.com", "email")
@@ -930,7 +930,7 @@ func example1() {
 
 ## Create forward
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -943,7 +943,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/post/domains/{domainName}/mailboxes/{emailAddress}/forwards
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.CreateForward("example.com", "email", map[string]interface{}{
@@ -958,7 +958,7 @@ func example1() {
 
 ## Update forward
 
-**Return:** [`*HostingEmail`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*HostingEmail`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/hosting.go#L123), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -972,7 +972,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/put/domains/{domainName}/mailboxes/{emailAddress}/forwards/{destination}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.Hosting{}.UpdateForward("example.com", "email", "dest", map[string]bool{
@@ -987,7 +987,7 @@ func example1() {
 
 ## Delete forward
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type           | Required            |
@@ -999,7 +999,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/domains_v2.html#operation/delete/domains/{domainName}/mailboxes/{emailAddress}/forwards/{destination}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.Hosting{}.DeleteForward("domain name", "email", "destination")
