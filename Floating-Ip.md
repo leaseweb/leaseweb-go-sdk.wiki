@@ -1,7 +1,7 @@
 Manage your Floating IPs with this API.
 
 ## List ranges
-**Return:** [`*FloatingIpRanges`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L24), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpRanges`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L24), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -14,7 +14,7 @@ Manage your Floating IPs with this API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.ListRanges()
@@ -33,7 +33,7 @@ func example2() {
 ```
 
 ## Get a range
-**Return:** [`*FloatingIpRange`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpRange`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L15), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type      | Required |
@@ -43,7 +43,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges/{rangeId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.GetRange("10.0.0.0_29")
@@ -54,7 +54,7 @@ func example1() {
 ```
 
 ## List range definitions
-**Return:** [`*FloatingIpDefinitions`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L43), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinitions`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L43), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name   | Type | Required |
@@ -68,7 +68,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges/{rangeId}/floatingIpDefinitions
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.ListRangeDefinitions("10.0.0.0_29")
@@ -87,7 +87,7 @@ func example2() {
 ```
 
 ## Get a range definition
-**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name      | Type      | Required |
@@ -98,7 +98,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/get/ranges/{rangeId}/floatingIpDefinitions/{floatingIpDefinitionId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.GetRangeDefinition("10.0.0.0_29", "88.17.34.108_32")
@@ -109,7 +109,7 @@ func example1() {
 ```
 
 ## Create a range definition
-**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type      | Required |
@@ -121,7 +121,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/post/ranges/{rangeId}/floatingIpDefinitions
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.CreateRangeDefinition("10.0.0.0_29", "88.17.0.5/32", "95.10.126.1")
@@ -132,7 +132,7 @@ func example1() {
 ```
 
 ## Update a range definition
-**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type      | Required |
@@ -144,7 +144,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/put/ranges/{rangeId}/floatingIpDefinitions/{floatingIpDefinitionId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.UpdateRangeDefinition("10.0.0.0_29", "88.17.34.108_32", "95.10.126.1")
@@ -155,7 +155,7 @@ func example1() {
 ```
 
 ## Remove a range definition
-**Return:** [`*FloatingIpDefinition`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*FloatingIpDefinition`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/floating_ip.go#L29), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type      | Required |
@@ -166,7 +166,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/floatingips_v2.html#operation/delete/ranges/{rangeId}/floatingIpDefinitions/{floatingIpDefinitionId}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.FloatingIpApi{}.RemoveRangeDefinition("10.0.0.0_29", "88.17.34.108_32")
