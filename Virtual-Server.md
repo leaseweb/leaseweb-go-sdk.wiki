@@ -1,7 +1,7 @@
 Control your virtual servers with the Virtual Servers API.
 
 ## List virtual servers
-**Return:** [`*VirtualServers`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServers`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
@@ -12,7 +12,7 @@ Control your virtual servers with the Virtual Servers API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/get/virtualServers
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.List()
@@ -31,7 +31,7 @@ func example2() {
 ```
 
 ## Get a virtual server
-**Return:** [`*VirtualServer`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServer`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L18), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type      | Required   |
@@ -41,7 +41,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/get/virtualServers/{id}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.Get("virtual server id")
@@ -52,7 +52,7 @@ func example1() {
 ```
 
 ## Update a virtual server
-**Return:** [`*VirtualServer`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServer`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L18), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type      | Required   |
@@ -63,7 +63,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/put/virtualServers/{id}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.Update("virtual server id", "new reference")
@@ -74,7 +74,7 @@ func example1() {
 ```
 
 ## Power on
-**Return:** [`*VirtualServerResult`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServerResult`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type      | Required   |
@@ -84,7 +84,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/post/virtualServers/{id}/powerOn
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.PowerOn("virtual server id")
@@ -95,7 +95,7 @@ func example1() {
 ```
 
 ## Power off
-**Return:** [`*VirtualServerResult`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServerResult`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type      | Required   |
@@ -105,7 +105,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/post/virtualServers/{id}/powerOff
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.PowerOff("virtual server id")
@@ -116,7 +116,7 @@ func example1() {
 ```
 
 ## Reboot
-**Return:** [`*VirtualServerResult`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServerResult`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type      | Required   |
@@ -126,7 +126,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/post/virtualServers/{id}/reboot
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.Reboot("virtual server id")
@@ -138,7 +138,7 @@ func example1() {
 
 
 ## Reinstall
-**Return:** [`*VirtualServerResult`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServerResult`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L41), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                | Type      | Required   |
@@ -149,7 +149,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/post/virtualServers/{id}/reinstall
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.Reinstall("virtual server id", "operating system id")
@@ -161,7 +161,7 @@ func example1() {
 
 ## List credentials
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type     | Required |
@@ -174,7 +174,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/get/virtualServers/{id}/credentials/{credentialType}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.ListCredentials("virtual server id", "credential type")
@@ -195,7 +195,7 @@ func example2() {
 
 ## Get a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name               | Type     | Required |
@@ -207,7 +207,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/get/virtualServers/{id}/credentials/{credentialType}/{username}
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.GetCredential("virtual server id", "username", "credential type")
@@ -219,7 +219,7 @@ func example1() {
 
 ## Get data traffic metrics
 
-**Return:** [`*DataTrafficMetricsV2`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L108), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DataTrafficMetricsV2`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L108), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name              | Type       | Required  |
@@ -233,7 +233,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/get/virtualServers/{id}/metrics/datatraffic
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.GetDataTrafficMetrics("virtual server id")
@@ -251,7 +251,7 @@ func example2() {
 ```
 
 ## List templates
-**Return:** [`*VirtualServerTemplates`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/virtual_server.go#L48), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*VirtualServerTemplates`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/virtual_server.go#L48), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
@@ -263,7 +263,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/virtualservers_v2.html#operation/get-virtualServers-virtualServerId-templates
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.VirtualServerApi{}.ListTemplates("virtual server id")
