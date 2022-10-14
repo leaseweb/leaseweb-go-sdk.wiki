@@ -1,7 +1,7 @@
 List and update your OpenVPN profiles to connect securely to your infrastructure.
 
 ## List OpenVPN profiles
-**Return:** [`*RemoteManagementProfiles`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/remote_management.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*RemoteManagementProfiles`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/remote_management.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type   | Required   |
@@ -12,7 +12,7 @@ List and update your OpenVPN profiles to connect securely to your infrastructure
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/remotemanagement_v2.html#operation/get/remoteManagement/profiles
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.RemoteManagementApi{}.ListProfiles()
@@ -31,7 +31,7 @@ func example2() {
 ```
 
 ## Change OpenVPN credentials
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name        | Type      | Required   |
@@ -41,7 +41,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/remotemanagement_v2.html#operation/post/remoteManagement/changeCredentials
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.RemoteManagementApi{}.ChangeCredentials("new password")
