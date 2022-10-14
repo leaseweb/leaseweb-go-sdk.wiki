@@ -2,7 +2,7 @@ Get an overview of all your services. You can also cancel services via this API.
 
 ## List services
 
-**Return:** [`*Services`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/services.go#L14), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Services`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/services.go#L14), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -13,7 +13,7 @@ Get an overview of all your services. You can also cancel services via this API.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-list-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.ServicesApi{}.List()
@@ -33,12 +33,12 @@ func example2() {
 
 ## List cancellation reasons
 
-**Return:** [`*ServicesCancellationReasons`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/services.go#L42), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*ServicesCancellationReasons`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/services.go#L42), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-cancel-reasons-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.ServicesApi{}.ListCancellationReasons()
@@ -50,7 +50,7 @@ func example1() {
 
 ## Get a service
 
-**Return:** [`*Service`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/services.go#L19), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Service`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/services.go#L19), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name         | Type     | Required |
@@ -60,7 +60,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.ServicesApi{}.Get("service id")
@@ -72,7 +72,7 @@ func example1() {
 
 ## Cancel a service
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type     | Required |
@@ -84,7 +84,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-cancel-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.ServicesApi{}.Cancel("service id", "I am scaling down", "CANCEL_OTHER")
@@ -97,7 +97,7 @@ func example1() {
 
 ## Uncancel a service
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name          | Type     | Required |
@@ -107,7 +107,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/services_v1.html#operation/services-uncancel-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.ServicesApi{}.Uncancel("service id")
