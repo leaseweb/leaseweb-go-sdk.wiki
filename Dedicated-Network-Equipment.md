@@ -2,7 +2,7 @@ Fully manage your dedicated network equipment.
 
 ## List network equipment
 
-**Return:** [`*DedicatedNetworkEquipments`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_network_equipment.go#L13), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedNetworkEquipments`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_network_equipment.go#L13), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -19,7 +19,7 @@ Fully manage your dedicated network equipment.
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.List()
@@ -39,7 +39,7 @@ func example2() {
 
 ## Get a network equipment
 
-**Return:** [`*DedicatedNetworkEquipment`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/dedicated_network_equipment.go#L18), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*DedicatedNetworkEquipment`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/dedicated_network_equipment.go#L18), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                   | Type       | Required |
@@ -49,7 +49,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.Get("network equipment id")
@@ -62,7 +62,7 @@ func example1() {
 
 ## Update a network equipment
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name                   | Type       | Required |
@@ -73,7 +73,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedNetworkEquipmentApi{}.Update("network equipment id", "new reference")
@@ -85,7 +85,7 @@ func example1() {
 
 ## List Ips
 
-**Return:** [`*Ips`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ips`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L15), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -101,7 +101,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.ListIps("network equipment id")
@@ -122,7 +122,7 @@ func example2() {
 
 ## Get an Ip
 
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -133,7 +133,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.GetIp("network equipment id", "127.0.0.1")
@@ -145,7 +145,7 @@ func example1() {
 
 ## Update an Ip
 
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -157,7 +157,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     params := map[string]string{"detectionProfile": "ADVANCED_LOW_UDP", "reverseLookup": "domain.example.com"}
@@ -170,7 +170,7 @@ func example1() {
 
 ## Null route an Ip
 
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -181,7 +181,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-null
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.NullRouteAnIp("network equipment id", "127.0.0.1")
@@ -193,7 +193,7 @@ func example1() {
 
 ## Remove null route an Ip
 
-**Return:** [`*Ip`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Ip`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L20), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -204,7 +204,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-ips-unnull
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.RemoveNullRouteAnIp("network equipment id", "127.0.0.1")
@@ -217,7 +217,7 @@ func example1() {
 
 ## List null routes
 
-**Return:** [`*NullRoutes`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*NullRoutes`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L70), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -229,7 +229,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-nullroutehistory
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.ListNullRoutes("network equipment id")
@@ -249,7 +249,7 @@ func example2() {
 
 ## List credentials
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -261,7 +261,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-list
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.ListCredentials("network equipment id")
@@ -281,7 +281,7 @@ func example2() {
 
 ## Create a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -294,7 +294,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-post
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.CreateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "admin pass")
@@ -306,7 +306,7 @@ func example1() {
 
 ## List credentials by type
 
-**Return:** [`*Credentials`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credentials`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L3), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -319,7 +319,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-list-type
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.ListCredentialsByType("network equipment id", "OPERATING_SYSTEM")
@@ -339,7 +339,7 @@ func example2() {
 
 ## Delete a credential
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -351,7 +351,7 @@ func example2() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-delete
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedNetworkEquipmentApi{}.DeleteCredential("network equipment id", "OPERATING_SYSTEM", "admin")
@@ -363,7 +363,7 @@ func example1() {
 
 ## Get a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -375,7 +375,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-get
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.GetCredential("network equipment id", "OPERATING_SYSTEM", "admin")
@@ -388,7 +388,7 @@ func example1() {
 
 ## Update a credential
 
-**Return:** [`*Credential`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*Credential`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L8), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -401,7 +401,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-credentials-put
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.UpdateCredential("network equipment id", "OPERATING_SYSTEM", "admin", "new pass")
@@ -413,7 +413,7 @@ func example1() {
 
 ## Power cycle server
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -423,7 +423,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-powercycle
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedNetworkEquipmentApi{}.PowerCycleServer("network equipment id")
@@ -435,7 +435,7 @@ func example1() {
 
 ## Power off server
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -445,7 +445,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-poweroff
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedNetworkEquipmentApi{}.PowerOffServer("network equipment id")
@@ -458,7 +458,7 @@ func example1() {
 
 ## Power on server
 
-**Return:** [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -468,7 +468,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-poweron
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     err := LSW.DedicatedNetworkEquipmentApi{}.PowerOnServer("network equipment id")
@@ -480,7 +480,7 @@ func example1() {
 
 ## Get power status
 
-**Return:** [`*PowerStatus`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/shared_type.go#L255), [`LeasewebError`](https://github.com/majidkarimizadeh/leaseweb-go-sdk/blob/master/rest.go#L21)
+**Return:** [`*PowerStatus`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/shared_type.go#L255), [`LeasewebError`](https://github.com/LeaseWeb/leaseweb-go-sdk/blob/master/rest.go#L21)
 
 **Arguments:**
 | Name     | Type    | Required |
@@ -490,7 +490,7 @@ func example1() {
 **Example:**
 ```golang
 // https://developer.leaseweb.com/api-docs/dedicatednetworkequipments_v2.html#operation/networkEquipments-powerinfo
-import LSW "github.com/majidkarimizadeh/leaseweb-go-sdk"
+import LSW "github.com/LeaseWeb/leaseweb-go-sdk"
 
 func example1() {
     result, err := LSW.DedicatedNetworkEquipmentApi{}.GetPowerStatus("network equipment id")
